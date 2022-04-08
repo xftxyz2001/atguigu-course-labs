@@ -64,7 +64,29 @@ newscehdule.json使用方法:将2022-04替换到你所运行项目的当前年�
 #### 4.3环境安装
 安装可参考：liilshop-环境部署手册-v1.0_巅峰键盘侠的博客-CSDN博客 https://blog.csdn.net/lihailin9073/article/details/122493969
 
-
+#### 4.4项目目录
+    hospital-manage：医院接口模拟端（已开发，直接使用）
+    yygh-parent：根目录，管理子模块：
+    common：公共模块父节点
+    common-util：工具类模块，所有模块都可以依赖于它
+    rabbit-util：rabbitmq业务封装
+    service-util：service服务的工具包，包含service服务的公共配置类，所有ervice模块依赖于它
+    server-gateway：服务网关
+    model：实体类模块
+    service：api接口服务父节点
+    service-hosp：医院api接口服务
+    service-cmn：公共api接口服务
+    service-user：用户api接口服务
+    service-order：订单api接口服务
+    service-oss：文件api接口服务
+    service-sms：短信 api接口服务
+    service-task：定时任务服务
+    service-statistics：统计api接口服务
+    service-client：feign服务调用父节点
+    service-cmn-client：公共api接口
+    service-hosp-client：医院api接口
+    service-order-client：订单api接口
+    
 ### 5.功能列表
 
 
