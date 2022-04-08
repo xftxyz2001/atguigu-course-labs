@@ -1,0 +1,178 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 32744 bytes for ChunkPool::allocate
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   In 32 bit mode, the process size limit was hit
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Use 64 bit Java on a 64 bit OS
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:273), pid=6680, tid=0x0000000000003928
+#
+# JRE version: Java(TM) SE Runtime Environment (8.0_152-b16) (build 1.8.0_152-b16)
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (25.152-b16 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x00000000034cb000):  JavaThread "main" [_thread_in_vm, id=14632, stack(0x0000000003310000,0x0000000003410000)]
+
+Stack: [0x0000000003310000,0x0000000003410000]
+[error occurred during error reporting (printing stack bounds), id 0xc0000005]
+
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+
+Java frames: (J=compiled Java code, j=interpreted, Vv=VM code)
+j  java.lang.invoke.MethodHandle.<clinit>()V+16
+v  ~StubRoutines::call_stub
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x000000001b004800 JavaThread "C1 CompilerThread3" daemon [_thread_blocked, id=1328, stack(0x000000001b880000,0x000000001b980000)]
+  0x000000001affc000 JavaThread "C2 CompilerThread2" daemon [_thread_blocked, id=13240, stack(0x000000001b780000,0x000000001b880000)]
+  0x000000001aff3000 JavaThread "C2 CompilerThread1" daemon [_thread_blocked, id=26092, stack(0x000000001b680000,0x000000001b780000)]
+  0x000000001aff2000 JavaThread "C2 CompilerThread0" daemon [_thread_blocked, id=7204, stack(0x000000001b580000,0x000000001b680000)]
+  0x000000001aee2800 JavaThread "Monitor Ctrl-Break" daemon [_thread_blocked, id=24248, stack(0x000000001b480000,0x000000001b580000)]
+  0x000000001a5bb800 JavaThread "Attach Listener" daemon [_thread_blocked, id=11460, stack(0x000000001ab80000,0x000000001ac80000)]
+  0x000000001a5ba800 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=15020, stack(0x000000001aa80000,0x000000001ab80000)]
+  0x0000000018636800 JavaThread "Finalizer" daemon [_thread_blocked, id=15100, stack(0x000000001a920000,0x000000001aa20000)]
+  0x000000001862f800 JavaThread "Reference Handler" daemon [_thread_blocked, id=12400, stack(0x000000001a420000,0x000000001a520000)]
+=>0x00000000034cb000 JavaThread "main" [_thread_in_vm, id=14632, stack(0x0000000003310000,0x0000000003410000)]
+
+Other Threads:
+  0x0000000018627000 VMThread [stack: 0x000000001a320000,0x000000001a420000] [id=19944]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x00000000034c1950] SymbolTable_lock - owner thread: 0x00000000034cb000
+
+Heap:
+ PSYoungGen      total 38400K, used 6161K [0x00000000d5f80000, 0x00000000d8a00000, 0x0000000100000000)
+  eden space 33280K, 18% used [0x00000000d5f80000,0x00000000d65846c8,0x00000000d8000000)
+  from space 5120K, 0% used [0x00000000d8500000,0x00000000d8500000,0x00000000d8a00000)
+  to   space 5120K, 0% used [0x00000000d8000000,0x00000000d8000000,0x00000000d8500000)
+ ParOldGen       total 87552K, used 0K [0x0000000081e00000, 0x0000000087380000, 0x00000000d5f80000)
+  object space 87552K, 0% used [0x0000000081e00000,0x0000000081e00000,0x0000000087380000)
+ Metaspace       used 3062K, capacity 4494K, committed 4864K, reserved 1056768K
+  class space    used 331K, capacity 386K, committed 512K, reserved 1048576K
+
+Card table byte_map: [0x0000000012a80000,0x0000000012e80000] byte_map_base: 0x0000000012671000
+
+Marking Bits: (ParMarkBitMap*) 0x000000005ba20860
+ Begin Bits: [0x0000000013930000, 0x00000000158b8000)
+ End Bits:   [0x00000000158b8000, 0x0000000017840000)
+
+Polling page: 0x0000000002e80000
+
+CodeCache: size=245760Kb used=1033Kb max_used=1044Kb free=244726Kb
+ bounds [0x00000000036c0000, 0x0000000003930000, 0x00000000126c0000]
+ total_blobs=232 nmethods=0 adapters=147
+ compilation: enabled
+
+Compilation events (0 events):
+No events
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (2 events):
+Event: 0.060 Thread 0x00000000034cb000 Exception <a 'java/lang/NoSuchMethodError': Method sun.misc.Unsafe.defineClass(Ljava/lang/String;[BII)Ljava/lang/Class; name or signature does not match> (0x00000000d5f87ca8) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u152\9742\hotspot\
+Event: 0.060 Thread 0x00000000034cb000 Exception <a 'java/lang/NoSuchMethodError': Method sun.misc.Unsafe.prefetchRead(Ljava/lang/Object;J)V name or signature does not match> (0x00000000d5f87f90) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u152\9742\hotspot\src\share\vm\prims
+
+Events (10 events):
+Event: 0.808 Thread 0x000000001aff3000 Thread added: 0x000000001aff3000
+Event: 0.809 Thread 0x000000001affc000 Thread added: 0x000000001affc000
+Event: 0.809 Thread 0x000000001b004800 Thread added: 0x000000001b004800
+Event: 0.809 loading class java/net/Socket done
+Event: 0.809 loading class java/lang/invoke/MethodHandleImpl
+Event: 0.809 loading class java/net/InetSocketAddress
+Event: 0.809 loading class java/net/SocketAddress
+Event: 0.809 loading class java/net/SocketAddress done
+Event: 0.809 loading class java/net/InetSocketAddress done
+Event: 0.809 loading class java/net/InetAddress
+
+
+Dynamic libraries:
+0x00007ff7f7cd0000 - 0x00007ff7f7d07000 	D:\Program Files\Java\jdk1.8.0_152\bin\java.exe
+0x00007ffcb0a30000 - 0x00007ffcb0c25000 	C:\Windows\SYSTEM32\ntdll.dll
+0x00007ffcaefb0000 - 0x00007ffcaf06e000 	C:\Windows\System32\KERNEL32.DLL
+0x00007ffcae500000 - 0x00007ffcae7c8000 	C:\Windows\System32\KERNELBASE.dll
+0x00007ffcaf150000 - 0x00007ffcaf1fe000 	C:\Windows\System32\ADVAPI32.dll
+0x00007ffcaf7b0000 - 0x00007ffcaf84e000 	C:\Windows\System32\msvcrt.dll
+0x00007ffcb0910000 - 0x00007ffcb09ac000 	C:\Windows\System32\sechost.dll
+0x00007ffcafa00000 - 0x00007ffcafb25000 	C:\Windows\System32\RPCRT4.dll
+0x00007ffcaee10000 - 0x00007ffcaefb0000 	C:\Windows\System32\USER32.dll
+0x00007ffcae840000 - 0x00007ffcae862000 	C:\Windows\System32\win32u.dll
+0x00007ffcb09b0000 - 0x00007ffcb09db000 	C:\Windows\System32\GDI32.dll
+0x00007ffcae980000 - 0x00007ffcaea8b000 	C:\Windows\System32\gdi32full.dll
+0x00007ffcae360000 - 0x00007ffcae3fd000 	C:\Windows\System32\msvcp_win.dll
+0x00007ffcae400000 - 0x00007ffcae500000 	C:\Windows\System32\ucrtbase.dll
+0x00007ffca5100000 - 0x00007ffca539a000 	C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.1110_none_60b5254171f9507e\COMCTL32.dll
+0x00007ffcb0760000 - 0x00007ffcb0790000 	C:\Windows\System32\IMM32.DLL
+0x000000005baa0000 - 0x000000005bb72000 	D:\Program Files\Java\jdk1.8.0_152\jre\bin\msvcr100.dll
+0x000000005b200000 - 0x000000005baa0000 	D:\Program Files\Java\jdk1.8.0_152\jre\bin\server\jvm.dll
+0x00007ffcafdb0000 - 0x00007ffcafdb8000 	C:\Windows\System32\PSAPI.DLL
+0x00007ffca62c0000 - 0x00007ffca62ca000 	C:\Windows\SYSTEM32\VERSION.dll
+0x00007ffca6290000 - 0x00007ffca62b7000 	C:\Windows\SYSTEM32\WINMM.dll
+0x00007ffca53c0000 - 0x00007ffca53c9000 	C:\Windows\SYSTEM32\WSOCK32.dll
+0x00007ffcaf990000 - 0x00007ffcaf9fb000 	C:\Windows\System32\WS2_32.dll
+0x000000005b1f0000 - 0x000000005b1ff000 	D:\Program Files\Java\jdk1.8.0_152\jre\bin\verify.dll
+0x000000005b1c0000 - 0x000000005b1e9000 	D:\Program Files\Java\jdk1.8.0_152\jre\bin\java.dll
+0x000000005b0b0000 - 0x000000005b0d3000 	D:\Program Files\Java\jdk1.8.0_152\jre\bin\instrument.dll
+0x000000005b1a0000 - 0x000000005b1b6000 	D:\Program Files\Java\jdk1.8.0_152\jre\bin\zip.dll
+0x00007ffcaffb0000 - 0x00007ffcb06f4000 	C:\Windows\System32\SHELL32.dll
+0x00007ffcac260000 - 0x00007ffcac9f4000 	C:\Windows\SYSTEM32\windows.storage.dll
+0x00007ffcaea90000 - 0x00007ffcaede4000 	C:\Windows\System32\combase.dll
+0x00007ffcadbb0000 - 0x00007ffcadbdc000 	C:\Windows\SYSTEM32\Wldp.dll
+0x00007ffcafe70000 - 0x00007ffcaff1d000 	C:\Windows\System32\SHCORE.dll
+0x00007ffcb08b0000 - 0x00007ffcb0905000 	C:\Windows\System32\shlwapi.dll
+0x00007ffcae090000 - 0x00007ffcae0af000 	C:\Windows\SYSTEM32\profapi.dll
+0x00007ffca33f0000 - 0x00007ffca340a000 	D:\Program Files\IntelliJ IDEA 2020.3.3\bin\breakgen64.dll
+
+VM Arguments:
+jvm_args: -XX:TieredStopAtLevel=1 -Xverify:none -Dspring.output.ansi.enabled=always -javaagent:D:\Program Files\IntelliJ IDEA 2020.3.3\lib\idea_rt.jar=59179:D:\Program Files\IntelliJ IDEA 2020.3.3\bin -Dcom.sun.management.jmxremote -Dspring.jmx.enabled=true -Dspring.liveBeansView.mbeanDomain -Dspring.application.admin.enabled=true -Dfile.encoding=UTF-8 
+java_command: com.atguigu.yygh.user.ServiceUserApplication
+java_class_path (initial): D:\Program Files\Java\jdk1.8.0_152\jre\lib\charsets.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\deploy.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\access-bridge-64.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\cldrdata.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\dnsns.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\jaccess.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\jfxrt.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\localedata.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\nashorn.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\sunec.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\sunjce_provider.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\sunmscapi.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\sunpkcs11.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\ext\zipfs.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\javaws.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\jce.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\jfr.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\jfxswt.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\jsse.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\management-agent.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\plugin.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\resources.jar;D:\Program Files\Java\jdk1.8.0_152\jre\lib\rt.jar;F:\workspace\yygh_parent\service\service_user\target\classes;F:\workspace\yygh_parent\service_client\service_cmn_client\target\classes;F:\workspace\yygh_parent\model\target\classes;D:\repository\org\projectlombok\lombok\1.18.10\lombok-1.18.10.jar;F:\workspace\yygh_parent\common\service_util\target\classes;F:\workspace\yygh_parent\common\common_util\target\classes;D:\repository\joda-time\joda-time\2.10.1\joda-time-2.10.1.jar;D:\repository\io\jsonwebtoken\jjwt\0.7.0\jjwt-0.7.0.jar;D:\repository\org\apache\httpcomponents\httpclient\4.5.1\httpclient-4.5.1.jar;D:\repository\org\apache\httpcomponents\httpcore\4.4.12\httpcore-4.4.12.jar;D:\reposito
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+JAVA_HOME=D:\Program Files\Java\jdk1.8.0_152
+JRE_HOME=D:\Program Files\Java\jdk1.8.0_152\jre
+CLASSPATH=.;D:\Program Files\Java\jdk1.8.0_152\lib\dt.jar;D:\Program Files\Java\jdk1.8.0_152\lib\tools.jar;
+PATH=D:\Program Files\nodejs\node_global;D:\Program Files\Python32\;D:\Program\rocketmq-all-4.3.0-bin-release\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.1\libnvvp;D:\Program Files\VanDyke Software\Clients\;C:\ProgramData\Oracle\Java\javapath;D:\app\Administrator\product\11.2.0\dbhome_1\bin;C:\WINDOWS\system32;?D:\Program Files\Git\bin;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;D:\Program Files\Java\jdk1.8.0_152\bin;D:\Program Files\Java\jdk1.8.0_152\jre\bin;D:\Program Files\apache-maven-3.6.3\bin;?D:\Program Files\Java\jdk1.8.0_191\bin;D:\Program Files\Java\jdk-10.0.2\bin;?D:\Program Files\Java\jdk-11.0.1\bin;D:\Program Files\MySQL\MySQL Server 5.5\bin;D:\Program Files\Redis\;?D:\Program Files\apache-tomcat-7.0.52\bin;D:\Program Files\apache-tomcat-9.0.11\bin;D:\Program Files\C-C++\TDM-GCC-32\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\ProgramData\chocolatey\bin;D:\Program Files\Git\bin;D:\Program Files\Git\mingw64\libexec\git-core;D:\Program Files\NetSarang\Xshell 7\;?D:\Program Files\Redis;C:\Program Files\NVIDIA Corporation\Nsight Compute 2020.2.0\;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;D:\Program Files\MiKTeX\miktex\bin\x64\;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;D:\Program Files\nodejs\node_global;D:\Program Files\nodejs\node_cache;D:\Program Files\MongoDB\Server\5.0\bin;D:\mysql57\bin;D:\Program Files\nodejs\;C:\Users\王正琦\AppData\Roaming\npm;D:\Program Files\erl10.4\bin;D:\Program\RabbitMQ Server\rabbitmq_server-3.8.2\bin;C:\Users\王正琦\AppData\Local\Microsoft\WindowsApps;C:\Users\王正琦\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\王正琦\AppData\Roaming\npm;D:\Program Files\nodejs\;
+USERNAME=王正琦
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 94 Stepping 3, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 10.0 , 64 bit Build 19041 (10.0.19041.1566)
+
+CPU:total 8 (initial active 8) (4 cores per cpu, 2 threads per core) family 6 model 94 stepping 3, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, rtm, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx
+
+Memory: 4k page, physical 8257852k(541148k free), swap 22778832k(3556k free)
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (25.152-b16) for windows-amd64 JRE (1.8.0_152-b16), built on Sep 14 2017 02:29:36 by "java_re" with MS VC++ 10.0 (VS2010)
+
+time: Thu Apr 07 13:24:07 2022
+elapsed time: 1 seconds (0d 0h 0m 1s)
+
