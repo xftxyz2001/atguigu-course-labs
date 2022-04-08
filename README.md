@@ -4,8 +4,21 @@
 
 
 
-### 1.项目简述
+### 1.项目简述及总结
 本项目根据尚硅谷视频教程制作，完成了视频中除阿里云OSS云存储以外的所有功能，采用邮箱的方式代替手机号登陆，并且由于是医院模拟系统没有scehdule_id数据，采用排班的id代替schedule_id。
+
+通过对该项目的学习，学习到了很多微服务架构项目中会遇到的问题及其解决方案
+
+同时增加了排查bug的能力(懂得都懂 :new_moon_with_face: )
+
+以下是本人总结的几个 常见问题
+[初期遇到的数据库表和前端代码勘误](文档：尚医通运行(1).note
+链接：http://note.youdao.com/noteshare?id=8fc26bcb223411b70e8106c0db5ff280&sub=F38CF56B13A448489235248E39CDF81F)
+
+这是大佬们总结的一个文档
+https://docs.qq.com/doc/DT2JPQUVvb015RHVB
+
+附pdf版:[常见错误说明](https://gitee.com/xuan-jian/yygh_parent/blob/master/img/%E5%B0%9A%E5%8C%BB%E9%80%9A%E9%A1%B9%E7%9B%AE%E2%80%94%E2%80%94%E9%97%AE%E9%A2%98%E6%9F%A5%E8%AF%A2%EF%BC%88%E6%9B%B4%E6%96%B0222%E4%B8%AA%EF%BC%89.pdf)
 
 
 ### 2.项目功能介绍
@@ -174,15 +187,3 @@ newscehdule.json使用方法:将2022-04替换到你所运行项目的当前年�
 ```
 后续会考虑推出
 ```
-### 11.项目总结
-通过对该项目的学习，学习到了很多微服务架构项目中会遇到的问题及其解决方案
-
-同时增加了排查bug的能力(懂得都懂 doge)
-
-以下是本人总结的几个 常见问题
-[初期遇到的数据库表和前端代码勘误](https://note.youdao.com/s/OyZm7BB4)
-
-这是大佬们总结的一个文档
-https://docs.qq.com/doc/DT2JPQUVvb015RHVB
-
-附pdf版:[常见错误说明](https://gitee.com/xuan-jian/yygh_parent/blob/master/img/%E5%B0%9A%E5%8C%BB%E9%80%9A%E9%A1%B9%E7%9B%AE%E2%80%94%E2%80%94%E9%97%AE%E9%A2%98%E6%9F%A5%E8%AF%A2%EF%BC%88%E6%9B%B4%E6%96%B0222%E4%B8%AA%EF%BC%89.pdf)
