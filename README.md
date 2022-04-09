@@ -132,10 +132,57 @@ newscehdule.json使用方法:将2022-04替换到你所运行项目的当前年�
     （5）取消预约订单
     
     7、就医提醒功能
+### 6.技术选型
 
-### 6.项目前端功能展示
+#### 6.1架构图
+![架构图](img/%E5%B0%9A%E5%8C%BB%E9%80%9A%E6%9E%B6%E6%9E%84%E5%9B%BE/%E5%B0%9A%E5%8C%BB%E9%80%9A%E6%9E%B6%E6%9E%84%E5%9B%BE.png)
+#### 6.2业务流程图
+![业务流程图](img/%E5%B0%9A%E5%8C%BB%E9%80%9A%E4%B8%9A%E5%8A%A1%E6%B5%81%E7%A8%8B%E5%9B%BE/%E5%B0%9A%E5%8C%BB%E9%80%9A%E4%B8%9A%E5%8A%A1%E6%B5%81%E7%A8%8B.png)
 
-#### 6.1前台
+### 7.后台技术选型
+
+| 说明           | 框架            | 说明           | 框架            |
+| -------------- | --------------- | -------------- | ------------- |
+| 基础框架       | Spring Boot     | 微服务框架| SpringCloud    |
+| 持久框架       | Mybatis-Plus    | 程序构建       | Maven         |
+| 关系型数据库   | MySQL+MobgoDB   | 消息中间件     | RabbitMQ      |
+| 缓存           | Redis          | 注册服务中心|Nacos|
+| 负载均衡-1     | Nginx        | 负载均衡-2|Spring Gareway
+| 短信           | 阿里云短信      | 认证           | JWT           |
+| 日志处理       | Log4j           | 接口规范       | RESTful       |
+
+### 8.前端技术选型
+
+| 说明       | 框架       | 说明       | 框架    |
+| ---------- | ---------- | ---------- | ------- |
+| 打包工具   | Webpack    | JS版本     | ES6     |
+| 基础JS框架 | Vue.js     | 路由管理   | Vue Router |
+| 状态管理   | Vuex    | 基础UI库   | Element-ui |
+|UI界面基于 | vueAdmin-template   |网络请求   | axios      |     
+
+
+
+### 9.版本升级
+
+```
+后续会考虑推出
+```
+
+可以采用xx-job替代现有的定时提醒功能
+
+添加Elasticsearch搜索引擎
+
+对Redis加入分布式锁Redisson
+
+加入Spring Security框架
+
+增加医院挂号排名功能 为用户进行推荐......
+
+
+
+### 10.项目前端功能展示
+
+#### 10.1前台
 
 #### 前台页面:
 ![前台页面](img/%E5%89%8D%E5%8F%B0/%E5%89%8D%E5%8F%B0%E9%A1%B5%E9%9D%A2.png)
@@ -159,7 +206,7 @@ newscehdule.json使用方法:将2022-04替换到你所运行项目的当前年�
 ![就诊人管理页面](img/%E5%89%8D%E5%8F%B0/%E5%B0%B1%E8%AF%8A%E4%BA%BA%E7%AE%A1%E7%90%86%E9%A1%B5%E9%9D%A2.png)
 #### 前台订单管理页面:
 ![前台订单管理页面](img/%E5%89%8D%E5%8F%B0/%E5%89%8D%E5%8F%B0%E8%AE%A2%E5%8D%95%E9%A1%B5%E9%9D%A2.png)
-#### 6.2后台
+#### 10.2后台
 #### 后台管理主页面:
 ![后台管理主页面](img/%E5%90%8E%E5%8F%B0/%E5%90%8E%E7%AB%AF%E7%AE%A1%E7%90%86%E9%A1%B5%E9%9D%A2.png)
 #### 用户管理页面:
@@ -171,41 +218,6 @@ newscehdule.json使用方法:将2022-04替换到你所运行项目的当前年�
 #### 预约统计页面:
 ![预约统计页面](img/%E5%90%8E%E5%8F%B0/%E9%A2%84%E7%BA%A6%E7%BB%9F%E8%AE%A1%E9%A1%B5%E9%9D%A2.png)
 
-#### 6.3还有一些必备的中间件和以及医院模拟截图都在[其他截图](https://gitee.com/xuan-jian/yygh_parent/tree/master/img)
+#### 10.3还有一些必备的中间件和以及医院模拟截图都在[其他截图](https://gitee.com/xuan-jian/yygh_parent/tree/master/img)
 
-#### 6.4医院模拟系统按照医院设置->医院信息->科室列表->排班列表依次填入[json数据](https://gitee.com/xuan-jian/yygh_parent/tree/master/img/%E6%A8%A1%E6%8B%9F%E5%8C%BB%E9%99%A2%E6%8E%A5%E5%8F%A3json%E6%95%B0%E6%8D%AE)中的json数据
-### 7.技术选型
-
-#### 7.1架构图
-![架构图](img/%E5%B0%9A%E5%8C%BB%E9%80%9A%E6%9E%B6%E6%9E%84%E5%9B%BE/%E5%B0%9A%E5%8C%BB%E9%80%9A%E6%9E%B6%E6%9E%84%E5%9B%BE.png)
-#### 7.2业务流程图
-![业务流程图](img/%E5%B0%9A%E5%8C%BB%E9%80%9A%E4%B8%9A%E5%8A%A1%E6%B5%81%E7%A8%8B%E5%9B%BE/%E5%B0%9A%E5%8C%BB%E9%80%9A%E4%B8%9A%E5%8A%A1%E6%B5%81%E7%A8%8B.png)
-
-### 8.后台技术选型
-
-| 说明           | 框架            | 说明           | 框架            |
-| -------------- | --------------- | -------------- | ------------- |
-| 基础框架       | Spring Boot     | 微服务框架| SpringCloud    |
-| 持久框架       | Mybatis-Plus    | 程序构建       | Maven         |
-| 关系型数据库   | MySQL+MobgoDB   | 消息中间件     | RabbitMQ      |
-| 缓存           | Redis          | 注册服务中心|Nacos|
-| 负载均衡-1     | Nginx        | 负载均衡-2|Spring Gareway
-| 短信           | 阿里云短信      | 认证           | JWT           |
-| 日志处理       | Log4j           | 接口规范       | RESTful       |
-
-### 9.前端技术选型
-
-| 说明       | 框架       | 说明       | 框架    |
-| ---------- | ---------- | ---------- | ------- |
-| 打包工具   | Webpack    | JS版本     | ES6     |
-| 基础JS框架 | Vue.js     | 路由管理   | Vue Router |
-| 状态管理   | Vuex    | 基础UI库   | Element-ui |
-|UI界面基于 | vueAdmin-template   |网络请求   | axios      |     
-
-
-
-### 10.版本升级
-
-```
-后续会考虑推出
-```
+#### 10.4医院模拟系统按照医院设置->医院信息->科室列表->排班列表依次填入[json数据](https://gitee.com/xuan-jian/yygh_parent/tree/master/img/%E6%A8%A1%E6%8B%9F%E5%8C%BB%E9%99%A2%E6%8E%A5%E5%8F%A3json%E6%95%B0%E6%8D%AE)中的json数据
