@@ -145,12 +145,12 @@ newscehdule.json使用方法:将2022-04替换到你所运行项目的当前年�
 | -------------- | --------------- | -------------- | ------------- |
 | 基础框架       | Spring Boot     | 微服务框架| SpringCloud    |
 | 持久框架       | Mybatis-Plus    | 程序构建       | Maven         |
-| 关系型数据库   | MySQL+MobgoDB   | 消息中间件     | RabbitMQ      |
+| 关系型数据库   | MySQL           | 消息中间件     | RabbitMQ      |
 | 缓存           | Redis          | 注册服务中心|Nacos|
 | 负载均衡-1     | Nginx        | 负载均衡-2|Spring Gareway
 | 短信           | 阿里云短信      | 认证           | JWT           |
 | 日志处理       | Log4j           | 接口规范       | RESTful       |
-
+| 非关系型数据库   | MongoDB   
 ### 8.前端技术选型
 
 | 说明       | 框架       | 说明       | 框架    |
