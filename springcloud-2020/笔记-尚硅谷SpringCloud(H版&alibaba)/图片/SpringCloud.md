@@ -28,7 +28,7 @@
 
 ## 2,创建子模块,pay模块
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的3.png)
+![](./sc的3.png)
 
 ### 1,子模块名字:
 
@@ -67,43 +67,43 @@ mybatis:
 
 #### 1,sql
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的4.png)
+![](./sc的4.png)
 
 #### 2,实体类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的5.png)
+![](./sc的5.png)
 
 #### 3,.entity类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的6.png)
+![](./sc的6.png)
 
 #### 4,dao层:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的7.png)
+![](./sc的7.png)
 
 #### 5,mapper配置文件类
 
 ​                **在resource下,创建mapper/PayMapper.xml**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的8.png)
+![](./sc的8.png)
 
 #### 6,写service和serviceImpl
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的9.png)
+![](./sc的9.png)
 
-![sc的9](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的10.png)
+![sc的9](./sc的10.png)
 
 #### 7,controller
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的11.png)
+![](./sc的11.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的12.png)
+![](./sc的12.png)
 
 ## 3,热部署:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的13.png)
+![](./sc的13.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的14.png)
+![](./sc的14.png)
 
 .....
 
@@ -113,13 +113,13 @@ mybatis:
 
 ## 4,order模块
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sc的3.png)
+![](./sc的3.png)
 
 ### **1,pom**
 
 ### **2,yml配置文件**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\order模块1.png)
+![](./order模块1.png)
 
 ### **3,主启动类**
 
@@ -133,17 +133,17 @@ mybatis:
 
 使用RestTemplate调用pay模块,
 
-​    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\order模块2.png)
+​    ![](./order模块2.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\order模块3.png)
+![](./order模块3.png)
 
 ​ 将restTemplate注入到容器
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\order模块4.png)
+![](./order模块4.png)
 
 编写controller:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\order模块5.png)
+![](./order模块5.png)
 
 ## 5,重构,
 
@@ -153,11 +153,11 @@ mybatis:
 
 ### 2,抽取公共pom
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\commons模块.png)
+![](./commons模块.png)
 
 ### 3,entity和实体类放入commons中
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\commons模块2.png)
+![](./commons模块2.png)
 
 ### 4,使用mavne,将commone模块打包(install),
 
@@ -173,13 +173,13 @@ mybatis:
 
 Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
-​    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的1.png)
+​    ![](./Eureka的1.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的2.png)
+![](./Eureka的2.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的3.png)
+![](./Eureka的3.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的4.png)
+![](./Eureka的4.png)
 
 ### **单机版eureka:**
 
@@ -189,15 +189,15 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 ​ eurka最新的依赖变了
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的5.png)
+![](./Eureka的5.png)
 
 #### 3,配置文件:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的6.png)
+![](./Eureka的6.png)
 
 #### 4,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的7.png)
+![](./Eureka的7.png)
 
 #### **5,此时就可以启动当前项目了**
 
@@ -207,15 +207,15 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 ##### 1.主启动类上,加注解,表示当前是eureka客户端
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的10.png)
+![](./Eureka的10.png)
 
 ##### 2,修改pom,引入
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的8.png)
+![](./Eureka的8.png)
 
 ##### 3,修改配置文件:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的9.png)
+![](./Eureka的9.png)
 
 ##### 4,pay模块重启,就可以注册到eureka中了
 
@@ -225,7 +225,7 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 #### 集群原理:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的11.png)
+![](./Eureka的11.png)
 
  ```java
 1,就是pay模块启动时,注册自己,并且自身信息也放入eureka
@@ -234,13 +234,13 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
         并且还会缓存一份到本地,每30秒更新一次
  ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的12.png)
+![](./Eureka的12.png)
 
 **集群构建原理:**
 
 ​ 互相注册
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的13.png)
+![](./Eureka的13.png)
 
 #### **构建新erueka项目**
 
@@ -254,11 +254,11 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 ​ 在写配置文件前,修改一下主机的hosts文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的14.png)
+![](./Eureka的14.png)
 
 首先修改之前的7001的eureka项目,因为多个eureka需要互相注册
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的15.png)
+![](./Eureka的15.png)
 
 然后修改7002
 
@@ -270,13 +270,13 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 ##### 4,然后启动7001,7002即可
 
-*![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的16.png)*
+*![](./Eureka的16.png)*
 
 #### 将pay,order模块注册到eureka集群中:
 
 ##### 1,只需要修改配置文件即可:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的17.png)
+![](./Eureka的17.png)
 
 ##### 2,两个模块都修改上面的都一样即可
 
@@ -310,11 +310,11 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 ​ 虽然我们是使用RestTemplate访问的微服务,但是也可以负载均衡的
 
-​        ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的18.png)
+​        ![](./Eureka的18.png)
 
 **注意这样还不可以,需要让RestTemplate开启负载均衡注解,还可以指定负载均衡算法,默认轮询**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的19.png)
+![](./Eureka的19.png)
 
 ### 4,修改服务主机名和ip在eureka的web上显示
 
@@ -322,47 +322,47 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 #### 1,修改配置文件:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的20.png)
+![](./Eureka的20.png)
 
 ### 5,eureka服务发现:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的21.png)
+![](./Eureka的21.png)
 
 以pay模块为例
 
 #### 1,首先添加一个注解,在controller中
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的22.png)
+![](./Eureka的22.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的23.png)
+![](./Eureka的23.png)
 
 #### 2,在主启动类上添加一个注解
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的24.png)
+![](./Eureka的24.png)
 
 **然后重启8001.访问/payment/discover**y
 
 ### 6,Eureka自我保护:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的26.png)
+![](./Eureka的26.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的27.png)
+![](./Eureka的27.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的25.png)
+![](./Eureka的25.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的28.png)
+![](./Eureka的28.png)
 
 **eureka服务端配置:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的29.png)
+![](./Eureka的29.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的30.png)
+![](./Eureka的30.png)
 
 ​            **设置接受心跳时间间隔**
 
 **客户端(比如pay模块):**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Eureka的31.png)
+![](./Eureka的31.png)
 
 **此时启动erueka和pay.此时如果直接关闭了pay,那么erueka会直接删除其注册信息**
 
@@ -380,15 +380,15 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 #### 2,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\zookeeper的3.png)
+![](./zookeeper的3.png)
 
 #### 3,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\zookeeper的1.png)
+![](./zookeeper的1.png)
 
 #### 4,controller
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\zookeeper的2.png)
+![](./zookeeper的2.png)
 
 #### 5,然后就可以启动
 
@@ -397,7 +397,7 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 解决:
 修改pom文件,改为与我们zk版本匹配的jar包
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\zookeeper的4.png)
+![](./zookeeper的4.png)
 
 **此时8003就注册到zk中了**
 
@@ -418,19 +418,19 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 #### 3,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\zookeeper的5.png)
+![](./zookeeper的5.png)
 
 #### 4主启动类:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\zookeeper的1.png)
+![](./zookeeper的1.png)
 
 #### 5,RestTemolate
 
-![注意,这里使用RestTemolate,要先注册它](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\zookeeper的6.png)
+![注意,这里使用RestTemolate,要先注册它](./zookeeper的6.png)
 
 #### 6,controller
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\zookeeper的7.png)
+![](./zookeeper的7.png)
 
 **然后启动即可注册到zk**
 
@@ -438,7 +438,7 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 只需要修改配置文件:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\zookeeper的5.png)
+![](./zookeeper的5.png)
 
 这个connect-string指定多个zk地址即可
 
@@ -448,15 +448,15 @@ connect-string: 1.2.3.4,2.3.4.5
 
 ## 8,Consul:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的1.png)
+![](./consul的1.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的2.png)
+![](./consul的2.png)
 
 ### 1,按照consul
 
 需要下载一个安装包
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的3.png)
+![](./consul的3.png)
 
 启动是一个命令行界面,需要输入consul agen-dev启动
 
@@ -470,15 +470,15 @@ cloud_consule_pay_8006
 
 #### 3,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的4.png)
+![](./consul的4.png)
 
 #### 4,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的5.png)
+![](./consul的5.png)
 
 #### 5,controller
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的6.png)
+![](./consul的6.png)
 
 #### 6,启动服务
 
@@ -492,11 +492,11 @@ cloud-consul-order-80
 
 #### 2,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的7.png)
+![](./consul的7.png)
 
 #### 3,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的5.png)
+![](./consul的5.png)
 
 #### 4,RestTemplate注册
 
@@ -504,53 +504,53 @@ cloud-consul-order-80
 
 #### 5,controller
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的8.png)
+![](./consul的8.png)
 
 #### 6,启动服务,测试
 
 ## 9,三个注册中心的异同:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的9.png)
+![](./consul的9.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的10.png)
+![](./consul的10.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\consul的11.png)
+![](./consul的11.png)
 
 # 3,服务调用
 
 ## 10,Ribbon负载均衡:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon.png)
+![](./Ribbon.png)
 
 **Ribbon目前也进入维护,基本上不准备更新了**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的2.png)
+![](./Ribbon的2.png)
 
 **进程内LB(本地负载均衡)**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的5.png)
+![](./Ribbon的5.png)
 
 **集中式LB(服务端负载均衡)**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的4.png)
+![](./Ribbon的4.png)
 
 **区别**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的3.png)
+![](./Ribbon的3.png)
 
 **Ribbon就是负载均衡+RestTemplate**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的6.png)
+![](./Ribbon的6.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的7.png)
+![](./Ribbon的7.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的8.png)
+![](./Ribbon的8.png)
 
 ### 使用Ribbon:
 
 #### 1,默认我们使用eureka的新版本时,它默认集成了ribbon:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的9.png)
+![](./Ribbon的9.png)
 
 **==这个starter中集成了reibbon了==**
 
@@ -558,13 +558,13 @@ cloud-consul-order-80
 
 **放到order模块中,因为只有order访问pay时需要负载均衡**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的10.png)
+![](./Ribbon的10.png)
 
 #### 3,RestTemplate类:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的11.png)
+![](./Ribbon的11.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的12.png)
+![](./Ribbon的12.png)
 
 ```java
 RestTemplate的:
@@ -578,13 +578,13 @@ RestTemplate的:
 
 **Rule接口有7个实现类,每个实现类代表一个负载均衡算法**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的14.png)
+![](./Ribbon的14.png)
 
 #### 使用Ribbon:
 
 **==这里使用eureka的那一套服务==**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的15.png)
+![](./Ribbon的15.png)
 
 **==也就是不能放在主启动类所在的包及子包下==**
 
@@ -592,15 +592,15 @@ RestTemplate的:
 
 ##### 2,额外创建一个包
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的16.png)
+![](./Ribbon的16.png)
 
 ##### 3,创建配置类,指定负载均衡算法
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的17.png)
+![](./Ribbon的17.png)
 
 ##### 4,在主启动类上加一个注解
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的18.png)
+![](./Ribbon的18.png)
 
 **表示,访问CLOUD_pAYMENT_SERVICE的服务时,使用我们自定义的负载均衡算法**
 
@@ -608,57 +608,57 @@ RestTemplate的:
 
 ##### 1,ribbon的轮询算法原理
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的19.png)
+![](./Ribbon的19.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的21.png)
+![](./Ribbon的21.png)
 
 ##### 2,自定义负载均衡算法:
 
 **1,给**pay模块(8001,8002),的controller方法添加一个方法,返回当前节点端口
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的23.png)
+![](./Ribbon的23.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的22.png)
+![](./Ribbon的22.png)
 
 **2,修改order模块**
 
 去掉@LoadBalanced
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的24.png)
+![](./Ribbon的24.png)
 
 ##### 3,自定义接口
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的29.png)
+![](./Ribbon的29.png)
 
 ​ ==具体的算法在实现类中实现==
 
 ##### 4,接口实现类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的25.png)
+![](./Ribbon的25.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的26.png)
+![](./Ribbon的26.png)
 
 ##### 5,修改controller:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的27.png)
+![](./Ribbon的27.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Ribbon的28.png)
+![](./Ribbon的28.png)
 
 ##### 6,启动服务,测试即可
 
 ## 11,OpenFeign
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的1.png)
+![](./Feign的1.png)
 
 **是一个声明式的web客户端,只需要创建一个接口,添加注解即可完成微服务之间的调用**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的2.png)
+![](./Feign的2.png)
 
 ==就是A要调用B,Feign就是在A中创建一个一模一样的B对外提供服务的的接口,我们调用这个接口,就可以服务到B==
 
 ### **Feign与OpenFeign区别**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的3.png)
+![](./Feign的3.png)
 
 ### 使用OpenFeign
 
@@ -675,19 +675,19 @@ RestTemplate的:
 
 #### 3,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的4.png)
+![](./Feign的4.png)
 
 #### 4,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的5.png)
+![](./Feign的5.png)
 
 #### 5,fegin需要调用的其他的服务的接口
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的6.png)
+![](./Feign的6.png)
 
 #### 6,controller
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的7.png)
+![](./Feign的7.png)
 
 #### 7测试:
 
@@ -707,28 +707,28 @@ RestTemplate的:
 
 **因为OpenFeign的底层是ribbon进行负载均衡,所以它的超时时间是由ribbon控制**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的8.png)
+![](./Feign的8.png)
 
 ### OpenFeign日志:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的9.png)
+![](./Feign的9.png)
 
 **OpenFeign的日志级别有:**
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的10.png)
+![](./Feign的10.png)
 
 #### 1,使用OpenFeign的日志:
 
 **实现在配置类中添加OpenFeign的日志类**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的11.png)
+![](./Feign的11.png)
 
 #### 2,为指定类设置日志级别:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的13.png)
+![](./Feign的13.png)
 
 **配置文件中:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Feign的12.png)
+![](./Feign的12.png)
 
 #### 3,启动服务即可
 
@@ -736,11 +736,11 @@ RestTemplate的:
 
 ## 12,Hystrix服务降级
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的2.png)
+![](./Hystrix的2.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的3.png)
+![](./Hystrix的3.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的4.png)
+![](./Hystrix的4.png)
 
 ### hystrix中的重要概念:
 
@@ -768,19 +768,19 @@ RestTemplate的:
 
 ##### 3,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的5.png)
+![](./Hystrix的5.png)
 
 ##### 4,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的8.png)
+![](./Hystrix的8.png)
 
 ##### 5,service
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的6.png)
+![](./Hystrix的6.png)
 
 ##### 6controller
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的7.png)
+![](./Hystrix的7.png)
 
 ##### 7,先测试:
 
@@ -800,19 +800,19 @@ RestTemplate的:
 
 ##### 3,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的9.png)
+![](./Hystrix的9.png)
 
 ##### 4,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的11.png)
+![](./Hystrix的11.png)
 
 ##### 5,远程调用pay模块的接口:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的12.png)
+![](./Hystrix的12.png)
 
 ##### 6,controller:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的13.png)
+![](./Hystrix的13.png)
 
 ##### 7,测试
 
@@ -820,13 +820,13 @@ RestTemplate的:
 
 ​ 再次压测2万并发,发现order访问也变慢了
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的14.png)
+![](./Hystrix的14.png)
 
 **解决:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的15.png)
+![](./Hystrix的15.png)
 
-##### ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的16.png)
+##### ![](./Hystrix的16.png)
 
 #### 3,配置服务降级:
 
@@ -834,37 +834,37 @@ RestTemplate的:
 
 ###### 1,为service的指定方法(会延迟的方法)添加@HystrixCommand注解
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的17.png)
+![](./Hystrix的17.png)
 
 ###### 2,主启动类上,添加激活hystrix的注解
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的18.png)
+![](./Hystrix的18.png)
 
 ###### 3,触发异常
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的19.png)
+![](./Hystrix的19.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的20.png)**可以看到,也触发了降级**
+![](./Hystrix的20.png)**可以看到,也触发了降级**
 
 ##### 2,修改order模块,进行服务降级
 
 一般服务降级,都是放在客户端(order模块),
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的21.png)
+![](./Hystrix的21.png)
 
 ###### 1,修改配置文件:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的22.png)
+![](./Hystrix的22.png)
 
 ###### **2,主启动类添加直接,启用hystrix:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的23.png)
+![](./Hystrix的23.png)
 
 ​
 
 ###### 3,修改controller,添加降级方法什么的
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的24.png)
+![](./Hystrix的24.png)
 
 ###### 4,测试
 
@@ -887,21 +887,21 @@ RestTemplate的:
 
 ###### 1,创建一个全局方法
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的26.png)
+![](./Hystrix的26.png)
 
 ###### 2,使用注解指定其为全局降级方法(默认降级方法)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的27.png)
+![](./Hystrix的27.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的25.png)
+![](./Hystrix的25.png)
 
 ###### 3,业务方法使用默认降级方法:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的28.png)
+![](./Hystrix的28.png)
 
 ###### 4,测试:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的29.png)
+![](./Hystrix的29.png)
 
 ##### 解决代码耦合度的问题:
 
@@ -909,15 +909,15 @@ RestTemplate的:
 
 ###### 1,Payservice接口是远程调用pay模块的,我们这里创建一个类实现service接口,在实现类中统一处理异常
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的30.png)
+![](./Hystrix的30.png)
 
 ###### 2,修改配置文件:添加:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的31.png)
+![](./Hystrix的31.png)
 
 ###### 3,让PayService的实现类生效:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的32.png)
+![](./Hystrix的32.png)
 
 ```java
 它的运行逻辑是:
@@ -932,7 +932,7 @@ RestTemplate的:
 
 ==此时将pay服务关闭,order再次访问==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的33.png)
+![](./Hystrix的33.png)
 
 可以看到,并没有报500错误,而是降级访问==实现类==的同名方法
 
@@ -944,26 +944,26 @@ RestTemplate的:
 
 ### 使用服务熔断:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的34.png)
+![](./Hystrix的34.png)
 
 **比如并发达到1000,我们就拒绝其他用户访问,在有用户访问,就访问降级方法**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的35.png)
+![](./Hystrix的35.png)
 
 #### 1,修改前面的pay模块
 
 ##### **1,修改Payservice接口,添加服务熔断相关的方法:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的37.png)
+![](./Hystrix的37.png)
 
 这里属性整体意思是:
 10秒之内(窗口,会移动),如果并发==超过==10个,或者10个并发中,失败了6个,就开启熔断器
 
-![image-20200414152637247](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的43.png)
+![image-20200414152637247](./Hystrix的43.png)
 
 IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比如UUID,反射,IO流等工具方法什么的都整合了
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的36.png)
+![](./Hystrix的36.png)
 
 ```java
 断路器的打开和关闭,是按照一下5步决定的
@@ -979,7 +979,7 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 添加一个测试方法;
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的39.png)
+![](./Hystrix的39.png)
 
 ##### 3,测试:
 
@@ -987,11 +987,11 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 ==多次访问,并且错误率超过60%:==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的40.png)
+![](./Hystrix的40.png)
 
 此时服务熔断,此时即使访问正确的也会报错:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的41.png)
+![](./Hystrix的41.png)
 
 **但是,当过了几秒后,又恢复了**
 
@@ -1003,27 +1003,27 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 ​ 以后需要什么属性,查看这个类即可
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的38.png)
+![](./Hystrix的38.png)
 
 ### 总结:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的42.png)
+![](./Hystrix的42.png)
 
 **==当断路器开启后:==**
 
-​    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的44.png)
+​    ![](./Hystrix的44.png)
 
 **==其他参数:==**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的45.png)
+![](./Hystrix的45.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的46.png)
+![](./Hystrix的46.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的47.png)
+![](./Hystrix的47.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的48.png)
+![](./Hystrix的48.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的49.png)
+![](./Hystrix的49.png)
 
 **熔断整体流程:**
 
@@ -1050,7 +1050,7 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 #### HystrixDashboard
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的51.png)
+![](./Hystrix的51.png)
 
 #### 2,使用HystrixDashboard:
 
@@ -1062,17 +1062,17 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 ##### 3,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的52.png)
+![](./Hystrix的52.png)
 
 ##### 4,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的53.png)
+![](./Hystrix的53.png)
 
 ##### 5,修改所有pay模块(8001,8002,8003...)
 
 **他们都添加一个pom依赖:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的54.png)
+![](./Hystrix的54.png)
 
 之前的pom文件中都添加过了,==这个是springboot的监控组件==
 
@@ -1086,7 +1086,7 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 ==8001的主启动类添加:==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的55.png)
+![](./Hystrix的55.png)
 
 **其他8002,8003都是一样的**
 
@@ -1096,19 +1096,19 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 **然后在web界面,指定9001要监控8001:**
 
-##### ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的56.png)
+##### ![](./Hystrix的56.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的57.png)
+![](./Hystrix的57.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的59.png)
+![](./Hystrix的59.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的58.png)
+![](./Hystrix的58.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的60.png)
+![](./Hystrix的60.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的61.png)
+![](./Hystrix的61.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Hystrix的62.png)
+![](./Hystrix的62.png)
 
 # 5,服务网关:
 
@@ -1116,59 +1116,59 @@ zuul停更了,
 
 ## 13,GateWay
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的1.png)
+![](./gateway的1.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的2.png)
+![](./gateway的2.png)
 
 **gateway之所以性能号,因为底层使用WebFlux,而webFlux底层使用netty通信(NIO)**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的3.png)
+![](./gateway的3.png)
 
 ### GateWay的特性:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的4.png)
+![](./gateway的4.png)
 
 ### GateWay与zuul的区别:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的5.png)
+![](./gateway的5.png)
 
 ### zuul1.x的模型:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的6.png)
+![](./gateway的6.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的7.png)
+![](./gateway的7.png)
 
 ### 什么是webflux:
 
 **是一个非阻塞的web框架,类似springmvc这样的**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的8.png)
+![](./gateway的8.png)
 
 ### GateWay的一些概念:
 
 #### 1,路由:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的9.png)
+![](./gateway的9.png)
 
 就是根据某些规则,将请求发送到指定服务上
 
 #### 2,断言:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的10.png)
+![](./gateway的10.png)
 
 就是判断,如果符合条件就是xxxx,反之yyyy
 
 #### 3,过滤:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的11.png)
+![](./gateway的11.png)
 
 ​    **路由前后,过滤请求**
 
 ### GateWay的工作原理:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的12.png)
+![](./gateway的12.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的13.png)
+![](./gateway的13.png)
 
 ### 使用GateWay:
 
@@ -1180,21 +1180,21 @@ zuul停更了,
 
 #### 2,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的14.png)
+![](./gateway的14.png)
 
 #### 3,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的15.png)
+![](./gateway的15.png)
 
 #### 4,针对pay模块,设置路由:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的16.png)
+![](./gateway的16.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的18.png)
+![](./gateway的18.png)
 
 **==修改GateWay模块(9527)的配置文件==:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的17.png)
+![](./gateway的17.png)
 
 这里表示,
 
@@ -1215,7 +1215,7 @@ zuul停更了,
 
 ​ localhost:9527/payment/get/1
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的19.png)
+![](./gateway的19.png)
 
 #### 6,GateWay的网关配置,
 
@@ -1225,7 +1225,7 @@ zuul停更了,
 
 ##### 创建配置类:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的20.png)
+![](./gateway的20.png)
 
 #### 8,然后重启服务即可
 
@@ -1241,30 +1241,30 @@ zuul停更了,
 
 #### 修改GateWay模块的配置文件:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的21.png)
+![](./gateway的21.png)
 
 #### 然后就可以启动微服务.测试
 
 ### Pridicate断言:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的24.png)
+![](./gateway的24.png)
 
 **我们之前在配置文件中配置了断言:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的22.png)
+![](./gateway的22.png)
 
 **这个断言表示,如果外部访问路径是指定路径,就路由到指定微服务上**
 
 可以看到,这里有一个Path,这个是断言的一种,==断言的类型==:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的23.png)
+![](./gateway的23.png)
 
 ```java
 After:
         可以指定,只有在指定时间后,才可以路由到指定微服务
 ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的26.png)
+![](./gateway的26.png)
 
 ​ 这里表示,只有在==2020年的2月21的15点51分37秒==之后,访问==才可以路由==
 
@@ -1272,7 +1272,7 @@ After:
 
 如何获取当前时区?**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的25.png)
+![](./gateway的25.png)
 
 ```java
 before:
@@ -1281,28 +1281,28 @@ before:
         需要指定两个时间,在他们之间的时间才可以访问
 ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的27.png)
+![](./gateway的27.png)
 
 ```java
 cookie:
         只有包含某些指定cookie(key,value),的请求才可以路由
 ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的28.png)
+![](./gateway的28.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的29.png)
+![](./gateway的29.png)
 
 ```java
 Header:
         只有包含指定请求头的请求,才可以路由
 ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的31.png)
+![](./gateway的31.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的32.png)
+![](./gateway的32.png)
 
 测试:
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的33.png)
+![](./gateway的33.png)
 
 ```java
 host:
@@ -1311,13 +1311,13 @@ host:
         那么这里就可以设置,只有用户是www.aa.com的请求,才进行路由
 ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的34.png)
+![](./gateway的34.png)
 
-![gateway的34](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的35.png)
+![gateway的34](./gateway的35.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的36.png)
+![](./gateway的36.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的37.png)
+![](./gateway的37.png)
 
 可以看到,如果带了域名访问,就可以,但是直接访问ip地址.就报错了
 
@@ -1326,7 +1326,7 @@ method:
         只有指定请求才可以路由,比如get请求...
 ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的38.png)
+![](./gateway的38.png)
 
 ```java
 path:
@@ -1334,18 +1334,18 @@ path:
         比如访问,/abc才路由
 ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的39.png)
+![](./gateway的39.png)
 
 ```java
 Query:
         必须带有请求参数才可以访问
 ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的40.png)
+![](./gateway的40.png)
 
 ### Filter过滤器:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的41.png)
+![](./gateway的41.png)
 
 #### 生命周期:
 
@@ -1353,13 +1353,13 @@ Query:
 
 #### 种类:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的42.png)
+![](./gateway的42.png)
 
 GateWayFilter,单一的过滤器
 
 **与断言类似,比如闲置,请求头,只有特定的请求头才放行,反之就过滤**:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的43.png)
+![](./gateway的43.png)
 
 GlobalFilter,全局过滤器:
 
@@ -1367,13 +1367,13 @@ GlobalFilter,全局过滤器:
 
 实现两个接口
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的44.png)
+![](./gateway的44.png)
 
 ​    **然后启动服务,即可,因为过滤器通过@COmponet已经加入到容器了**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的46.png)
+![](./gateway的46.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\gateway的45.png)
+![](./gateway的45.png)
 
 # 6,服务配置:
 
@@ -1388,13 +1388,13 @@ GlobalFilter,全局过滤器:
 
 所以有了springconfig配置中心
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的1.png)
+![](./springconfig的1.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的2.png)
+![](./springconfig的2.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的3.png)
+![](./springconfig的3.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的4.png)
+![](./springconfig的4.png)
 
 ### 使用配置中心:
 
@@ -1402,7 +1402,7 @@ GlobalFilter,全局过滤器:
 
 **初始化git环境:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的5.png)
+![](./springconfig的5.png)
 
 #### 1,新建config模块:
 
@@ -1412,15 +1412,15 @@ GlobalFilter,全局过滤器:
 
 #### 3,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的6.png)
+![](./springconfig的6.png)
 
 #### 4,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的7.png)
+![](./springconfig的7.png)
 
 #### 5,修改hosts:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的8.png)
+![](./springconfig的8.png)
 
 #### 6,配置完成
 
@@ -1428,31 +1428,31 @@ GlobalFilter,全局过滤器:
 
 启动3344    (要先启动eureka)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的9.png)
+![](./springconfig的9.png)
 
 它实际上就是,读取到配置文件中的GitHub的地址,然后拼接上/master/config-dev.yml
 
 #### 7,读取配置文件的规则:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的10.png)
+![](./springconfig的10.png)
 
 ==2,==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的11.png)
+![](./springconfig的11.png)
 
 **这里默认会读取master分支,因为我们配置文件中配置了**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的12.png)
+![](./springconfig的12.png)
 
 ==3==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的13.png)
+![](./springconfig的13.png)
 
 注意,这个方式读取到的配置是==json格式==的
 
 **所有规则:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的14.png)
+![](./springconfig的14.png)
 
 ### 2,创建配置中心客户端:
 
@@ -1470,21 +1470,21 @@ GlobalFilter,全局过滤器:
 
 这个配置文件的作用是,先到配置中心加载配置,然后加载到application.yml中
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的15.png)
+![](./springconfig的15.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的16.png)
+![](./springconfig的16.png)
 
 #### 4,主启动类:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的17.png)
+![](./springconfig的17.png)
 
 #### 5,controller类
 
 就是上面提到的,以rest风格将配置对外暴露
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的18.png)
+![](./springconfig的18.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的19.png)
+![](./springconfig的19.png)
 
 **如果客户端运行正常,就会读取到github上配置文件的,config.info下的配置**
 
@@ -1494,7 +1494,7 @@ GlobalFilter,全局过滤器:
 
 ​ 访问3355的 /configInfo
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的21.png)
+![](./springconfig的21.png)
 
 #### 7,问题::
 
@@ -1508,15 +1508,15 @@ GlobalFilter,全局过滤器:
 
 ##### 1,修改3355,添加一个pom依赖:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的22.png)
+![](./springconfig的22.png)
 
 ##### 2,修改配置文件,添加一个配置:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的23.png)
+![](./springconfig的23.png)
 
 ##### 3,修改controller:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的24.png)
+![](./springconfig的24.png)
 
 ##### 4,此时重启服务
 
@@ -1524,7 +1524,7 @@ GlobalFilter,全局过滤器:
 
 因为此时,还需要==外部==发送post请求通知3355
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的25.png)
+![](./springconfig的25.png)
 
 **此时在刷新3355,发现可以获取到最新的配置文件了,这就实现了动态获取配置文件,因为3355并没有重启**
 
@@ -1550,11 +1550,11 @@ GlobalFilter,全局过滤器:
 
 ## SpringCloud Bus:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的26.png)
+![](./springconfig的26.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的27.png)
+![](./springconfig的27.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的31.png)
+![](./springconfig的31.png)
 
 注意,这里年张图片,就代表两种广播方式
 
@@ -1564,7 +1564,7 @@ GlobalFilter,全局过滤器:
 
 **为什么被称为总线?**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的28.png)
+![](./springconfig的28.png)
 
 ```java
 就是通过消息队列达到广播的效果
@@ -1575,13 +1575,13 @@ GlobalFilter,全局过滤器:
 
 #### 1,配置rabbitmq环境:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的29.png)
+![](./springconfig的29.png)
 
 #### **2,之前只有一个配置中心客户端,这里在创建一个**
 
 ​ ==**复制3355即可,创建为3366**==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的30.png)
+![](./springconfig的30.png)
 
 全部复制3355的即可
 
@@ -1591,13 +1591,13 @@ GlobalFilter,全局过滤器:
 
 ​ ==就是上面两个图片的两种方式==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的32.png)
+![](./springconfig的32.png)
 
 **这两种方式,第二种跟合适,因为:**
 
 ​ ==第一种的缺点:==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\springconfig的33.png)
+![](./springconfig的33.png)
 
 #### **配置第二种方式:**
 
@@ -1605,31 +1605,31 @@ GlobalFilter,全局过滤器:
 
 ###### 1,修改配置文件:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的1.png)
+![](./Bus的1.png)
 
 ###### 2,添加pom
 
 **springboot的监控组件,和消息总线**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的3.png)
+![](./Bus的3.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的2.png)
+![](./Bus的2.png)
 
 ##### 2,修改3355(配置中心的客户端)
 
 ###### 1,pom:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的3.png)
+![](./Bus的3.png)
 
-![Bus的2](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的2.png)
+![Bus的2](./Bus的2.png)
 
 ###### 2,配置文件:
 
 ==注意配置文件的名字,要改为bootstrap.yml==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的5.png)
+![](./Bus的5.png)
 
-![image-20200415102708661](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的4)
+![image-20200415102708661](./Bus的4.png)
 
 ##### 3,修改3366(也是配置中心的客户端)
 
@@ -1643,11 +1643,11 @@ GlobalFilter,全局过滤器:
 
 ==此时只需要刷新3344,即可让3355,3366动态获取最新的配置文件==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的6.png)
+![](./Bus的6.png)
 
 其原理就是:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的7.png)
+![](./Bus的7.png)
 
 **所有客户端都监听了一个rabbitMq的topic,我们将信息放入这个topic,所有客户端都可以送到,从而实时更新**
 
@@ -1655,15 +1655,15 @@ GlobalFilter,全局过滤器:
 
 ​ 就是只通知部分服务,比如只通知3355,不通知3366
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的8.png)
+![](./Bus的8.png)
 
-![Bus的8](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的9.png)
+![Bus的8](./Bus的9.png)
 
 **只通知3355**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的11.png)
+![](./Bus的11.png)
 
-​    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Bus的12.png)
+​    ![](./Bus的12.png)
 
 **可以看到,实际上就是通过==微服务的名称+端口号==进行指定**
 
@@ -1683,41 +1683,41 @@ GlobalFilter,全局过滤器:
 
 ​ 不需要管底层是kafka还是rabbitMq
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的1.png)
+![](./SpringCloudStream的1.png)
 
 ### ==什么是Spring Cloud Stream==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的2.png)
+![](./SpringCloudStream的2.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的3.png)
+![](./SpringCloudStream的3.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的4.png)
+![](./SpringCloudStream的4.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的5.png)
+![](./SpringCloudStream的5.png)
 
 ### ==**Spring Cloud Stream是怎么屏蔽底层差异的?**==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的6.png)
+![](./SpringCloudStream的6.png)
 
 **绑定器:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的7.png)
+![](./SpringCloudStream的7.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的8.png)
+![](./SpringCloudStream的8.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的9.png)
+![](./SpringCloudStream的9.png)
 
 ### **Spring Cloud Streamd 通信模式:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的10.png)![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的11.png)
+![](./SpringCloudStream的10.png)![](./SpringCloudStream的11.png)
 
 ### Spring Cloud Stream的业务流程:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的12.png)
+![](./SpringCloudStream的12.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的14.png)
+![](./SpringCloudStream的14.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的13.png)
+![](./SpringCloudStream的13.png)
 
 ```java
 类似flume中的channel,source,sink 估计是借鉴(抄袭)的
@@ -1727,13 +1727,13 @@ GlobalFilter,全局过滤器:
 
 ### 常用注解和api:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的15.png)
+![](./SpringCloudStream的15.png)
 
 ### 使用SpringCloudStream:
 
 需要创建三个项目,一个生产者,两个消费者
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的16.png)
+![](./SpringCloudStream的16.png)
 
 ### 1,创建生产者
 
@@ -1741,21 +1741,21 @@ GlobalFilter,全局过滤器:
 
 #### 2,配置文件
 
-![image-20200415114816133](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的17)
+![image-20200415114816133](./SpringCloudStream的17.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的18.png)
+![](./SpringCloudStream的18.png)
 
 #### 3,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的19.png)
+![](./SpringCloudStream的19.png)
 
 #### 4,service和实现类
 
 service定义发送消息
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的20.png)
+![](./SpringCloudStream的20.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的21.png)
+![](./SpringCloudStream的21.png)
 
 **这里,就会调用send方法,将消息发送给channel,**
 
@@ -1763,7 +1763,7 @@ service定义发送消息
 
 #### 5,controller
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的22.png)
+![](./SpringCloudStream的22.png)
 
 #### 6,可以测试
 
@@ -1785,17 +1785,17 @@ service定义发送消息
 
 **==input==就表示,当前服务是一个消费者,需要消费消息,下面就是指定消费哪个Exchange中的消息**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的23.png)
+![](./SpringCloudStream的23.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的24.png)
+![](./SpringCloudStream的24.png)
 
 #### 3,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的25.png)
+![](./SpringCloudStream的25.png)
 
 #### 4,业务类(消费数据)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的26.png)
+![](./SpringCloudStream的26.png)
 
 **生产者发送消息时,使用send方法发送,send方法发送的是一个个Message,里面封装了数据**
 
@@ -1805,7 +1805,7 @@ service定义发送消息
 
 **此时使用生产者生产消息**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的27.png)
+![](./SpringCloudStream的27.png)
 
 ==可以看到,消费者已经接收到消息了==
 
@@ -1831,17 +1831,17 @@ service定义发送消息
 
 但是此时查询消费者,发现8802,8803==都消费到了同一条数据==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的28.png)
+![](./SpringCloudStream的28.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的29.png)
+![](./SpringCloudStream的29.png)
 
 #### 1,自定义分组
 
 **修改8802,8803的配置文件**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的30.png)
+![](./SpringCloudStream的30.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的31 - 副本.png)
+![](./SpringCloudStream的31%20-%20副本.png)
 
 **现在将8802,8803都分到了A组**
 
@@ -1849,11 +1849,11 @@ service定义发送消息
 
 **然后此时生产者生产两条消息**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的33.png)
+![](./SpringCloudStream的33.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的34.png)
+![](./SpringCloudStream的34.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\SpringCloudStream的35.png)
+![](./SpringCloudStream的35.png)
 
 **可以看到,每人只消费了一条消息,并且没有重复消费**
 
@@ -1884,17 +1884,17 @@ service定义发送消息
 
 **sleuth要解决的问题:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sleuth的1.png)
+![](./sleuth的1.png)
 
 **而来sleuth就是用于追踪每个请求的整体链路**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sleuth的2.png)
+![](./sleuth的2.png)
 
 ### 使用sleuth:
 
 #### 1,安装zipkin:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sleuth的3.png)
+![](./sleuth的3.png)
 
 **运行jar包**
 
@@ -1904,15 +1904,15 @@ service定义发送消息
 
 ​ localhost:9411/zipkin/
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sleuth的4.png)
+![](./sleuth的4.png)
 
 **一条链路完整图片:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sleuth的5.png)
+![](./sleuth的5.png)
 
 **精简版:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sleuth的6.png)
+![](./sleuth的6.png)
 
 **可以看到,类似链表的形式**
 
@@ -1924,13 +1924,13 @@ service定义发送消息
 
 **引入pom:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sleuth的7.png)
+![](./sleuth的7.png)
 
 这个包虽然叫zipkin但是,里面包含了zpikin与sleuth
 
 **修改配置文件:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sleuth的8.png)
+![](./sleuth的8.png)
 
 ##### 2,修改80
 
@@ -1946,7 +1946,7 @@ service定义发送消息
 
 启动7001.8001,80,9411
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sleuth的9.png)
+![](./sleuth的9.png)
 
 # 10,Spring CloudAlibaba:
 
@@ -1958,12 +1958,12 @@ service定义发送消息
 
 ==支持的功能==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的1.png)
+![](./Alibaba的1.png)
 
 几乎可以将之前的Spring Cloud代替
 
 ==具体组件==:
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的2.png)
+![](./Alibaba的2.png)
 
 ## Nacos:
 
@@ -2005,9 +2005,9 @@ service定义发送消息
 
 父项目管理alibaba的依赖:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的4.png)
+![](./Alibaba的4.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的3.png)
+![](./Alibaba的3.png)
 
 ==9001的pom==:
 
@@ -2015,15 +2015,15 @@ service定义发送消息
 
 #### 2,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的5.png)
+![](./Alibaba的5.png)
 
 #### 3,启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的6.png)
+![](./Alibaba的6.png)
 
 #### 4,controller:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的7.png)
+![](./Alibaba的7.png)
 
 #### 5,测试
 
@@ -2051,7 +2051,7 @@ service定义发送消息
 
 #### 2,配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的8.png)
+![](./Alibaba的8.png)
 
 **这个server-url的作用是,我们在controller,需要使用RestTempalte远程调用9001,**
 
@@ -2059,17 +2059,17 @@ service定义发送消息
 
 #### 3,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的9.png)
+![](./Alibaba的9.png)
 
 #### 4,编写配置类
 
 ​ ==因为Naocs要使用Ribbon进行负载均衡,那么就需要使用RestTemplate==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的10.png)
+![](./Alibaba的10.png)
 
 #### 5,controller:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的11.png)
+![](./Alibaba的11.png)
 
 #### 6,测试
 
@@ -2079,15 +2079,15 @@ service定义发送消息
 
 Nacos它既可以支持CP,也可以支持AP,可以切换
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的12.png)
+![](./Alibaba的12.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的13.png)
+![](./Alibaba的13.png)
 
 ==下面这个curl命令,就是切换模式==
 
 ### 使用Nacos作为配置中心:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的14.png)
+![](./Alibaba的14.png)
 
 **==需要创建配置中心的客户端模块==**
 
@@ -2101,21 +2101,21 @@ cloudalibaba-Nacos-config-client-3377
 
 ​ 主要是为了可以与spring clodu config无缝迁移
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的15.png)
+![](./Alibaba的15.png)
 
 ```java
 可以看到
 ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的16.png)
+![](./Alibaba的16.png)
 
 #### 3,主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的18.png)
+![](./Alibaba的18.png)
 
 #### 4,controller
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的17.png)
+![](./Alibaba的17.png)
 
 ```java
 可以看到,这里也添加了@RefreshScope
@@ -2123,19 +2123,19 @@ cloudalibaba-Nacos-config-client-3377
 
 ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的19.png)
+![](./Alibaba的19.png)
 
 #### 5,在Nacos添加配置信息:
 
 ==**Nacos的配置规则:**==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的20.png)
+![](./Alibaba的20.png)
 
 **配置规则,就是我们在客户端如何指定读取配置文件,配置文件的命名的规则**
 
 默认的命名方式:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的21.png)
+![](./Alibaba的21.png)
 
 ```java
 prefix:
@@ -2148,15 +2148,15 @@ prefix:
         就是当前文件的格式(后缀),目前只支持yml和properties
 ```
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的24.png)
+![](./Alibaba的24.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的25.png)
+![](./Alibaba的25.png)
 
 ==在web UI上创建配置文件:==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的22.png)
+![](./Alibaba的22.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的23.png)
+![](./Alibaba的23.png)
 
 注意,DataId就是配置文件名字:
 
@@ -2168,7 +2168,7 @@ prefix:
 
 访问3377
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的26.png)
+![](./Alibaba的26.png)
 
 **拿到了配置文件中的值**
 
@@ -2182,29 +2182,29 @@ prefix:
 
 ### Nacos配置中心之分类配置:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的27.png)
+![](./Alibaba的27.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的28.png)
+![](./Alibaba的28.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的29.png)
+![](./Alibaba的29.png)
 
 NameSpace默认有一个:public名称空间
 
 这三个类似java的: 包名 + 类名 + 方法名
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的30.png)
+![](./Alibaba的30.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的31.png)
+![](./Alibaba的31.png)
 
 #### 1,配置不同DataId:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的32.png)
+![](./Alibaba的32.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的33.png)
+![](./Alibaba的33.png)
 
 ​ ==通过配置文件,实现多环境的读取:==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的34.png)
+![](./Alibaba的34.png)
 
 ```java
 此时,改为dev,就会读取dev的配置文件,改为test,就会读取test的配置文件
@@ -2214,17 +2214,17 @@ NameSpace默认有一个:public名称空间
 
 直接在新建配置文件时指定组
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的35.png)
+![](./Alibaba的35.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的36.png)
+![](./Alibaba的36.png)
 
 ==在客户端配置,使用指定组的配置文件:==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的37.png)
+![](./Alibaba的37.png)
 
 **这两个配置文件都要修改**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的38.png)
+![](./Alibaba的38.png)
 
 ​
 
@@ -2232,13 +2232,13 @@ NameSpace默认有一个:public名称空间
 
 #### 配置不同的namespace:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的39.png)
+![](./Alibaba的39.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的42.png)
+![](./Alibaba的42.png)
 
 ==客户端配置使用不同名称空间:==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的41.png)
+![](./Alibaba的41.png)
 
 **要通过命名空间id指定**
 
@@ -2246,13 +2246,13 @@ OK,测试
 
 ### Nacos集群和持久化配置:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的45.png)
+![](./Alibaba的45.png)
 
 Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,就不能使用自己的数据库
 
 ​ 不然每个节点一个数据库,那么数据就不统一了,需要使用外部的mysql
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的43.png)
+![](./Alibaba的43.png)
 
 #### 1,单机版,切换mysql数据库:
 
@@ -2264,7 +2264,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 **2,修改Nacos安装目录下的安排application.properties,添加:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的46.png)
+![](./Alibaba的46.png)
 
 **3,此时可以重启nacos,那么就会改为使用我们自己的mysql**
 
@@ -2272,7 +2272,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 ==官方架构图:==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的45.png)
+![](./Alibaba的45.png)
 
 **需要一个Nginx作为VIP**
 
@@ -2290,15 +2290,15 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 ​ 这里使用3333,4444,5555作为三个Nacos节点监听的端口
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的47.png)
+![](./Alibaba的47.png)
 
 5,我们这里就不配置在不同节点上了,就放在一个节点上
 
 ​ 既然要在一个节点上启动不同Nacos实例,就要修改startup.sh,使其根据不同端口启动不同Nacos实例
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的48.png)
+![](./Alibaba的48.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的49.png)
+![](./Alibaba的49.png)
 
 可以看到,这个脚本就是通过jvm启动nacos
 
@@ -2306,7 +2306,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 6,配置Nginx:
 
-​            ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的50.png)
+​            ![](./Alibaba的50.png)
 
 7,启动Nacos:
 ./startup.sh -p 3333
@@ -2324,21 +2324,21 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 ​ 如果可以进入nacos的web界面,就证明安装成功了
 
 9,将微服务注册到Nacos集群:
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的51.png)
+![](./Alibaba的51.png)
 
 10,进入Nacos的web界面
 
 ​ 可以看到,已经注册成功
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的52.png)
+![](./Alibaba的52.png)
 
 ## Sentinel:
 
 实现熔断与限流,就是Hystrix
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的53.png)
+![](./Alibaba的53.png)
 
-​    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的54.png)
+​    ![](./Alibaba的54.png)
 
 ### ==使用sentinel:==
 
@@ -2364,15 +2364,15 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 2. 配置文件
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的55.png)
+![](./Alibaba的55.png)
 
 3. 主启动类
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\Alibaba的56.png)
+![](./Alibaba的56.png)
 
 4. controller\
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的1.png)
+![](./sentinel的1.png)
 
 5. 到这里就可以启动8401
 
@@ -2382,7 +2382,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 ​ 访问localhost/8401/testA
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的2.png)
+![](./sentinel的2.png)
 
 6. 可以看到.已经开始监听了
 
@@ -2392,29 +2392,29 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 流量限制控制规则
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的7.png)
+![](./sentinel的7.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的3.png)
+![](./sentinel的3.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的4.png)
+![](./sentinel的4.png)
 
 ==流控模式==:
 
 1. 直接快速失败
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的9.png)
+    ![](./sentinel的9.png)
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的5.png)
+    ![](./sentinel的5.png)
 
        ==直接失败的效果:==
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的6.png)
+    ![](./sentinel的6.png)
 
 2. 线程数:
 
-   ​        ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的8.png)
+   ​        ![](./sentinel的8.png)
 
-   ​    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的10.png)
+   ​    ![](./sentinel的10.png)
 
    ```
    比如a请求过来,处理很慢,在一直处理,此时b请求又过来了
@@ -2422,16 +2422,16 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
            那么就会报错
    ```
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的11.png)
+   ![](./sentinel的11.png)
 
 
 3. 关联:
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的12.png)
+   ![](./sentinel的12.png)
 
    ==应用场景:  比如**支付接口**达到阈值,就要限流下**订单的接口**,防止一直有订单==
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的13.png)
+   ![](./sentinel的13.png)
 
    **当testA达到阈值,qps大于1,就让testB之后的请求直接失败**
 
@@ -2444,45 +2444,45 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 5. 预热Warm up:
 
-    ​	 ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的14.png)
+    ​	 ![](./sentinel的14.png)
 
-      ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的15.png)
+      ![](./sentinel的15.png)
 
-     ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的16.png)
+     ![](./sentinel的16.png)
 
      ==应用场景==
 
-     ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的17.png)
+     ![](./sentinel的17.png)
 
 6. 排队等待:
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的18.png)
+    ![](./sentinel的18.png)
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的19.png)
+    ![](./sentinel的19.png)
 
 ### 降级规则:
 
 **就是熔断降级**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的21.png)
+![](./sentinel的21.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的20.png)
+![](./sentinel的20.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的22.png)
+![](./sentinel的22.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的23.png)
+![](./sentinel的23.png)
 
 #### 1,RT配置:
 
 新增一个请求方法用于测试
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的24.png)
+![](./sentinel的24.png)
 
 ==配置RT:==
 
 ​ 这里配置的PT,默认是秒级的平均响应时间
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的25.png)
+![](./sentinel的25.png)
 
 默认计算平均时间是: 1秒类进入5个请求,并且响应的平均值超过阈值(这里的200ms),就报错]
 
@@ -2490,45 +2490,45 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 ==测试==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的27.png)
+![](./sentinel的27.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的26.png)
+![](./sentinel的26.png)
 
 **默认熔断后.就直接抛出异常**
 
 #### 2,异常比例:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的28.png)
+![](./sentinel的28.png)
 
 修改请求方法
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的29.png)
+![](./sentinel的29.png)
 
 配置:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的31.png)
+![](./sentinel的31.png)
 
 ==如果没触发熔断,这正常抛出异常==:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的32.png)
+![](./sentinel的32.png)
 
 ==触发熔断==:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的33.png)
+![](./sentinel的33.png)
 
 #### 3, 异常数:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的34.png)
+![](./sentinel的34.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的35.png)
+![](./sentinel的35.png)
 
 一分钟之内,有5个请求发送异常,进入熔断
 
 ### 热点规则:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的36.png)
+![](./sentinel的36.png)
 
-​    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的37.png)
+​    ![](./sentinel的37.png)
 
 比如:
 
@@ -2540,47 +2540,47 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 ==如何自定义降级方法,而不是默认的抛出异常?==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的38.png)
+![](./sentinel的38.png)
 
 **使用@SentinelResource直接实现降级方法,它等同Hystrix的@HystrixCommand**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的39.png)
+![](./sentinel的39.png)
 
 ==定义热点规则:==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的40.png)
+![](./sentinel的40.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的42.png)
+![](./sentinel的42.png)
 
 **此时我们访问/testHotkey并且带上才是p1**
 
 ​ 如果qps大于1,就会触发我们定义的降级方法
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的41.png)
+![](./sentinel的41.png)
 
 **但是我们的参数是P2,就没有问题**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的44.png)
+![](./sentinel的44.png)
 
 只有带了p1,才可能会触发热点限流
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的43.png)
+![](./sentinel的43.png)
 
 #### 2,设置热点规则中的其他选项:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的45.png)
+![](./sentinel的45.png)
 
 **需求:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的46.png)
+![](./sentinel的46.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的47.png)
+![](./sentinel的47.png)
 
 ==测试==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的48.png)
+![](./sentinel的48.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的49.png)
+![](./sentinel的49.png)
 
 **注意:**
 
@@ -2594,7 +2594,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 只有触发热点规则才会降级
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的50.png)
+![](./sentinel的50.png)
 
 ### 3,系统规则:
 
@@ -2603,14 +2603,14 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 对整体限流,比如设置qps到达100,这里限流会限制整个系统不可以
 
-*![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的51.png)*
+*![](./sentinel的51.png)*
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的52.png)
+![](./sentinel的52.png)
 
 ==测试==:
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的53.png)
+![](./sentinel的53.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的54.png)
+![](./sentinel的54.png)
 
 ### @SentinelResource注解:
 
@@ -2622,11 +2622,11 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
    添加我们自己的commone包的依赖
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的55.png)
+   ![](./sentinel的55.png)
 
 2. 额外创建一个controller类
 
-​     ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的56.png)
+​     ![](./sentinel的56.png)
 
 
 3. 配置限流
@@ -2635,19 +2635,19 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     **这样也是可以的,也就是不一定要指定访问路径**
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的57.png)
+    ![](./sentinel的57.png)
 
 4. 测试.
 
     可以看到已经进入降级方法了
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的58.png)
+    ![](./sentinel的58.png)
 
 5. ==此时我们关闭8401服务==
 
     可以看到,这些定义的规则是临时的,关闭服务,规则就没有了
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的59.png)
+    ![](./sentinel的59.png)
 
 **可以看到,上面配置的降级方法,又出现Hystrix遇到的问题了**
 
@@ -2659,34 +2659,34 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 1. ==单独创建一个类,用于处理限流==
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的1.png)
+   ![](./sentinel的的1.png)
 
 2. ==在controller中,指定使用自定义类中的方法作为降级方法==
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的2.png)
+   ![](./sentinel的的2.png)
 
 3. ==Sentinel中定义流控规则==:
 
    这里资源名,是以url指定,也可以使用@SentinelResource注解value的值指定
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的5.png)
+   ![](./sentinel的的5.png)
 
 
 4. ==测试==:
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的3.png)
+   ![](./sentinel的的3.png)
 
 5. ==整体==:
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的4.png)
+   ![](./sentinel的的4.png)
 
 6.
 
 #### @SentinelResource注解的其他属性:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的7.png)
+![](./sentinel的的7.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的6.png)
+![](./sentinel的的6.png)
 
 ### 服务熔断:
 
@@ -2698,7 +2698,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 2. 配置文件
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的8.png)*
+    ![](./sentinel的的8.png)*
 
 3. 主启动类
 
@@ -2717,7 +2717,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 4. controller
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的9.png)
+    ![](./sentinel的的9.png)
 
      **然后启动9003.9004**
 
@@ -2729,29 +2729,29 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 2. 配置文件
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的10.png)
+    ![](./sentinel的的10.png)
 
 3. 主启动类
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的11.png)
+    ![](./sentinel的的11.png)
 
 4. 配置类
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的12.png)
+   ![](./sentinel的的12.png)
 
 5. controller
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的13.png)
+    ![](./sentinel的的13.png)
 
-    6.   **==为业务方法添加fallback来指定降级方法==**:
+    6.  **==为业务方法添加fallback来指定降级方法==**:
 
-        ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的14.png)
+         ![](./sentinel的的14.png)
 
         ​	==重启order==
 
         测试:
 
-        ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的15.png)
+         ![](./sentinel的的15.png)
 
          
 
@@ -2765,11 +2765,11 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     7.   **==为业务方法添加blockHandler,看看是什么效果==**
 
-         ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的16.png)
+         ![](./sentinel的的16.png)
 
          **重启84,访问业务方法:**
 
-        ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的17.png)
+         ![](./sentinel的的17.png)
 
          可以看到.,直接报错了,并没有降级
 
@@ -2779,15 +2779,15 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     8.   **==如果fallback和blockHandler都配置呢?==**]
 
-         ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的18.png)
+         ![](./sentinel的的18.png)
 
          **设置qps规则,阈值1**
 
-         ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的19.png)
+         ![](./sentinel的的19.png)
 
          ==测试:==
 
-        ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的20.png)
+         ![](./sentinel的的20.png)
 
          
 
@@ -2795,13 +2795,13 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     9.  **==@SentinelResource还有一个属性,exceptionsToIgnore==**
 
-         ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的21.png)
+         ![](./sentinel的的21.png)
 
          **exceptionsToIgnore指定一个异常类,**
 
         ​					**表示如果当前方法抛出的是指定的异常,不降级,直接对用户抛出异常**
 
-         ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的22.png)
+         ![](./sentinel的的22.png)
 
 ### sentinel整合ribbon+openFeign+fallback
 
@@ -2809,31 +2809,31 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     1. pom
 
-       ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的23.png)
+       ![](./sentinel的的23.png)
 
     2. 配置文件
 
-       ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的24.png)
+       ![](./sentinel的的24.png)
 
     3. 主启动类,也要修改
 
-       ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的25.png)
+       ![](./sentinel的的25.png)
 
     4. 创建远程调用pay模块的接口
 
-       ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的26.png)
+       ![](./sentinel的的26.png)
 
     5. 创建这个接口的实现类,用于降级
 
-       ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的27.png)
+       ![](./sentinel的的27.png)
 
     6. 再次修改接口,指定降级类
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的28.png)
+    ![](./sentinel的的28.png)
 
     7. controller添加远程调用
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的29.png)
+    ![](./sentinel的的29.png)
 
     8. 测试
 
@@ -2841,19 +2841,19 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     9. 测试,如果关闭9003.看看84会不会降级
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的30.png)
+    ![](./sentinel的的30.png)
 
     **可以看到,正常降级了**
 
 **熔断框架比较**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的31.png)
+![](./sentinel的的31.png)
 
 ### sentinel持久化规则
 
 默认规则是临时存储的,重启sentinel就会消失
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的32.png)
+![](./sentinel的的32.png)
 
 **这里以之前的8401为案例进行修改:**
 
@@ -2874,7 +2874,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     添加:
 
-     ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的33.png)
+     ![](./sentinel的的33.png)
 
      **实际上就是指定,我们的规则要保证在哪个名称空间的哪个分组下**
 
@@ -2884,27 +2884,27 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 3. **在nacos中创建一个配置文件,dataId就是上面配置文件中指定的**
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的34.png)
+   ![](./sentinel的的34.png)
 
    ==json中,这些属性的含义:==
 
-    ​	![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的35.png)
+    ​	![](./sentinel的的35.png)
 
 4. 启动8401:
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的36.png)
+   ![](./sentinel的的36.png)
 
    可以看到,直接读取到了规则
 
 5. 关闭8401
 
-    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的37.png)
+    ![](./sentinel的的37.png)
 
 6. 此时重启8401,如果sentinel又可以正常读取到规则,那么证明持久化成功
 
     可以看到,又重新出现了
 
-     ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\sentinel的的38.png)
+     ![](./sentinel的的38.png)
 
 ## Seata:
 
@@ -2912,11 +2912,11 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 **分布式事务中的一些概念,也是seata中的概念:**
 
-​        ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala.png)
+​        ![](./seala.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的2.png)
+![](./seala的2.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的3.png)
+![](./seala的3.png)
 
 ### seata安装:
 
@@ -2924,11 +2924,11 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 2. **修改file.conf**
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的4.png)
+   ![](./seala的4.png)
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的5.png)
+   ![](./seala的5.png)
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的6.png)
+   ![](./seala的6.png)
 
 3. **mysql建库建表**
 
@@ -2940,7 +2940,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 配置seata作为微服务,指定注册中心
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的7.png)
+![](./seala的7.png)
 
 5. 启动
 
@@ -2950,21 +2950,21 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 **业务说明**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的8.png)
+![](./seala的8.png)
 
 下单--->库存--->账号余额
 
 1. 创建三个数据库
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的9.png)
+   ![](./seala的9.png)
 
 2. 创建对应的表
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的10.png)
+![](./seala的10.png)
 
 3. 创建回滚日志表,方便查看
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的11.png)
+![](./seala的11.png)
 
 **注意==每个库都要执行一次==这个sql,生成回滚日志表**
 
@@ -3442,7 +3442,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
         
 
-    7.   **entity类(也叫domain类)**
+    7.  **entity类(也叫domain类)**
 
          ```java
         @Data
@@ -3460,7 +3460,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
          
          ```
 
-        ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的12.png)
+         ![](./seala的12.png)
 
          
 
@@ -3559,9 +3559,9 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 5. **全局创建完成后,首先测试不加seata**
 
-   ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的14.png)
+   ![](./seala的14.png)
 
-     ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的13.png)
+     ![](./seala的13.png)
 
 6. 使用seata:
 
@@ -3606,43 +3606,43 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 ### setat原理:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的15.png)
+![](./seala的15.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的16.png)
+![](./seala的16.png)
 
 **seata提供了四个模式:**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的17.png)
+![](./seala的17.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的18.png)
+![](./seala的18.png)
 
 ==第一阶段:==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的20.png)
+![](./seala的20.png)
 
-​    ![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的19.png)
+​    ![](./seala的19.png)
 
 ==二阶段之提交==:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的21.png)
+![](./seala的21.png)
 
 ==二阶段之回滚:==
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的22.png)
+![](./seala的22.png)
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的23.png)
+![](./seala的23.png)
 
 ==断点==:
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的24.png)
+![](./seala的24.png)
 
 **可以看到,他们的xid全局事务id是一样的,证明他们在一个事务下**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的25.png)
+![](./seala的25.png)
 
 **before 和 after的原理就是**
 
-![](C:\Users\陈超\Desktop\Linux\springboot+cloud\springcloud\seala的26.png)
+![](./seala的26.png)
 
 **在更新数据之前,先解析这个更新sql,然后查询要更新的数据,进行保存**
 

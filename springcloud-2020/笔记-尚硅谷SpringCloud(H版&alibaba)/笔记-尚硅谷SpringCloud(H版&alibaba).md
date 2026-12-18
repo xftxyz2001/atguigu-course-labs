@@ -28,7 +28,7 @@
 
 ## 2,创建子模块,pay模块
 
-![](.\图片\sc的3.png)
+![](./图片/sc的3.png)
 
 ### 1,子模块名字:
 
@@ -67,43 +67,43 @@ mybatis:
 
 #### 1,sql
 
-![](.\图片\sc的4.png)
+![](./图片/sc的4.png)
 
 #### 2,实体类
 
-![](.\图片\sc的5.png)
+![](./图片/sc的5.png)
 
 #### 3,.entity类
 
-![](.\图片\sc的6.png)
+![](./图片/sc的6.png)
 
 #### 4,dao层:
 
-![](.\图片\sc的7.png)
+![](./图片/sc的7.png)
 
 #### 5,mapper配置文件类
 
 ​                **在resource下,创建mapper/PayMapper.xml**
 
-![](.\图片\sc的8.png)
+![](./图片/sc的8.png)
 
 #### 6,写service和serviceImpl
 
-![](.\图片\sc的9.png)
+![](./图片/sc的9.png)
 
-![sc的9](.\图片\sc的10.png)
+![sc的9](./图片/sc的10.png)
 
 #### 7,controller
 
-![](.\图片\sc的11.png)
+![](./图片/sc的11.png)
 
-![](.\图片\sc的12.png)
+![](./图片/sc的12.png)
 
 ## 3,热部署:
 
-![](.\图片\sc的13.png)
+![](./图片/sc的13.png)
 
-![](.\图片\sc的14.png)
+![](./图片/sc的14.png)
 
 .....
 
@@ -113,13 +113,13 @@ mybatis:
 
 ## 4,order模块
 
-![](.\图片\sc的3.png)
+![](./图片/sc的3.png)
 
 ### **1,pom**
 
 ### **2,yml配置文件**
 
-![](.\图片\order模块1.png)
+![](./图片/order模块1.png)
 
 ### **3,主启动类**
 
@@ -133,17 +133,17 @@ mybatis:
 
 使用RestTemplate调用pay模块,
 
-​    ![](.\图片\order模块2.png)
+​    ![](./图片/order模块2.png)
 
-![](.\图片\order模块3.png)
+![](./图片/order模块3.png)
 
  将restTemplate注入到容器
 
-![](.\图片\order模块4.png)
+![](./图片/order模块4.png)
 
 编写controller:
 
-![](.\图片\order模块5.png)
+![](./图片/order模块5.png)
 
 ## 5,重构,
 
@@ -153,11 +153,11 @@ mybatis:
 
 ### 2,抽取公共pom
 
-![](.\图片\commons模块.png)
+![](./图片/commons模块.png)
 
 ### 3,entity和实体类放入commons中
 
-![](.\图片\commons模块2.png)
+![](./图片/commons模块2.png)
 
 ### 4,使用mavne,将commone模块打包(install),
 
@@ -173,13 +173,13 @@ mybatis:
 
 Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
-​    ![](.\图片\Eureka的1.png)
+​    ![](./图片/Eureka的1.png)
 
-![](.\图片\Eureka的2.png)
+![](./图片/Eureka的2.png)
 
-![](.\图片\Eureka的3.png)
+![](./图片/Eureka的3.png)
 
-![](.\图片\Eureka的4.png)
+![](./图片/Eureka的4.png)
 
 ### **单机版eureka:**
 
@@ -189,15 +189,15 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
  eurka最新的依赖变了
 
-![](.\图片\Eureka的5.png)
+![](./图片/Eureka的5.png)
 
 #### 3,配置文件:
 
-![](.\图片\Eureka的6.png)
+![](./图片/Eureka的6.png)
 
 #### 4,主启动类
 
-![](.\图片\Eureka的7.png)
+![](./图片/Eureka的7.png)
 
 #### **5,此时就可以启动当前项目了**
 
@@ -207,15 +207,15 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 ##### 1.主启动类上,加注解,表示当前是eureka客户端
 
-![](.\图片\Eureka的10.png)
+![](./图片/Eureka的10.png)
 
 ##### 2,修改pom,引入
 
-![](.\图片\Eureka的8.png)
+![](./图片/Eureka的8.png)
 
 ##### 3,修改配置文件:
 
-![](.\图片\Eureka的9.png)
+![](./图片/Eureka的9.png)
 
 ##### 4,pay模块重启,就可以注册到eureka中了
 
@@ -225,7 +225,7 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 #### 集群原理:
 
-![](.\图片\Eureka的11.png)
+![](./图片/Eureka的11.png)
 
  ```java
 1,就是pay模块启动时,注册自己,并且自身信息也放入eureka
@@ -234,13 +234,13 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
         并且还会缓存一份到本地,每30秒更新一次
  ```
 
-![](.\图片\Eureka的12.png)
+![](./图片/Eureka的12.png)
 
 **集群构建原理:**
 
  互相注册
 
-![](.\图片\Eureka的13.png)
+![](./图片/Eureka的13.png)
 
 #### **构建新erueka项目**
 
@@ -254,11 +254,11 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
  在写配置文件前,修改一下主机的hosts文件
 
-![](.\图片\Eureka的14.png)
+![](./图片/Eureka的14.png)
 
 首先修改之前的7001的eureka项目,因为多个eureka需要互相注册
 
-![](.\图片\Eureka的15.png)
+![](./图片/Eureka的15.png)
 
 然后修改7002
 
@@ -270,13 +270,13 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 ##### 4,然后启动7001,7002即可
 
-*![](.\图片\Eureka的16.png)*
+*![](./图片/Eureka的16.png)*
 
 #### 将pay,order模块注册到eureka集群中:
 
 ##### 1,只需要修改配置文件即可:
 
-![](.\图片\Eureka的17.png)
+![](./图片/Eureka的17.png)
 
 ##### 2,两个模块都修改上面的都一样即可
 
@@ -310,11 +310,11 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
  虽然我们是使用RestTemplate访问的微服务,但是也可以负载均衡的
 
-​        ![](.\图片\Eureka的18.png)
+​        ![](./图片/Eureka的18.png)
 
 **注意这样还不可以,需要让RestTemplate开启负载均衡注解,还可以指定负载均衡算法,默认轮询**
 
-![](.\图片\Eureka的19.png)
+![](./图片/Eureka的19.png)
 
 ### 4,修改服务主机名和ip在eureka的web上显示
 
@@ -322,47 +322,47 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 #### 1,修改配置文件:
 
-![](.\图片\Eureka的20.png)
+![](./图片/Eureka的20.png)
 
 ### 5,eureka服务发现:
 
-![](.\图片\Eureka的21.png)
+![](./图片/Eureka的21.png)
 
 以pay模块为例
 
 #### 1,首先添加一个注解,在controller中
 
-![](.\图片\Eureka的22.png)
+![](./图片/Eureka的22.png)
 
-![](.\图片\Eureka的23.png)
+![](./图片/Eureka的23.png)
 
 #### 2,在主启动类上添加一个注解
 
-![](.\图片\Eureka的24.png)
+![](./图片/Eureka的24.png)
 
 **然后重启8001.访问/payment/discover**y
 
 ### 6,Eureka自我保护:
 
-![](.\图片\Eureka的26.png)
+![](./图片/Eureka的26.png)
 
-![](.\图片\Eureka的27.png)
+![](./图片/Eureka的27.png)
 
-![](.\图片\Eureka的25.png)
+![](./图片/Eureka的25.png)
 
-![](.\图片\Eureka的28.png)
+![](./图片/Eureka的28.png)
 
 **eureka服务端配置:**
 
-![](.\图片\Eureka的29.png)
+![](./图片/Eureka的29.png)
 
-![](.\图片\Eureka的30.png)
+![](./图片/Eureka的30.png)
 
 ​            **设置接受心跳时间间隔**
 
 **客户端(比如pay模块):**
 
-![](.\图片\Eureka的31.png)
+![](./图片/Eureka的31.png)
 
 **此时启动erueka和pay.此时如果直接关闭了pay,那么erueka会直接删除其注册信息**
 
@@ -380,15 +380,15 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 #### 2,配置文件
 
-![](.\图片\zookeeper的3.png)
+![](./图片/zookeeper的3.png)
 
 #### 3,主启动类
 
-![](.\图片\zookeeper的1.png)
+![](./图片/zookeeper的1.png)
 
 #### 4,controller
 
-![](.\图片\zookeeper的2.png)
+![](./图片/zookeeper的2.png)
 
 #### 5,然后就可以启动
 
@@ -397,7 +397,7 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 解决:
 修改pom文件,改为与我们zk版本匹配的jar包
 
-![](.\图片\zookeeper的4.png)
+![](./图片/zookeeper的4.png)
 
 **此时8003就注册到zk中了**
 
@@ -418,19 +418,19 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 #### 3,配置文件
 
-![](.\图片\zookeeper的5.png)
+![](./图片/zookeeper的5.png)
 
 #### 4主启动类:
 
-![](.\图片\zookeeper的1.png)
+![](./图片/zookeeper的1.png)
 
 #### 5,RestTemolate
 
-![注意,这里使用RestTemolate,要先注册它](.\图片\zookeeper的6.png)
+![注意,这里使用RestTemolate,要先注册它](./图片/zookeeper的6.png)
 
 #### 6,controller
 
-![](.\图片\zookeeper的7.png)
+![](./图片/zookeeper的7.png)
 
 **然后启动即可注册到zk**
 
@@ -438,7 +438,7 @@ Eureka用于**==服务注册==**,目前官网**已经停止更新**
 
 只需要修改配置文件:
 
-![](.\图片\zookeeper的5.png)
+![](./图片/zookeeper的5.png)
 
 这个connect-string指定多个zk地址即可
 
@@ -448,15 +448,15 @@ connect-string: 1.2.3.4,2.3.4.5
 
 ## 8,Consul:
 
-![](.\图片\consul的1.png)
+![](./图片/consul的1.png)
 
-![](.\图片\consul的2.png)
+![](./图片/consul的2.png)
 
 ### 1,按照consul
 
 需要下载一个安装包
 
-![](.\图片\consul的3.png)
+![](./图片/consul的3.png)
 
 启动是一个命令行界面,需要输入consul agen-dev启动
 
@@ -470,15 +470,15 @@ cloud_consule_pay_8006
 
 #### 3,配置文件
 
-![](.\图片\consul的4.png)
+![](./图片/consul的4.png)
 
 #### 4,主启动类
 
-![](.\图片\consul的5.png)
+![](./图片/consul的5.png)
 
 #### 5,controller
 
-![](.\图片\consul的6.png)
+![](./图片/consul的6.png)
 
 #### 6,启动服务
 
@@ -492,11 +492,11 @@ cloud-consul-order-80
 
 #### 2,配置文件
 
-![](.\图片\consul的7.png)
+![](./图片/consul的7.png)
 
 #### 3,主启动类
 
-![](.\图片\consul的5.png)
+![](./图片/consul的5.png)
 
 #### 4,RestTemplate注册
 
@@ -504,53 +504,53 @@ cloud-consul-order-80
 
 #### 5,controller
 
-![](.\图片\consul的8.png)
+![](./图片/consul的8.png)
 
 #### 6,启动服务,测试
 
 ## 9,三个注册中心的异同:
 
-![](.\图片\consul的9.png)
+![](./图片/consul的9.png)
 
-![](.\图片\consul的10.png)
+![](./图片/consul的10.png)
 
-![](.\图片\consul的11.png)
+![](./图片/consul的11.png)
 
 # 3,服务调用
 
 ## 10,Ribbon负载均衡:
 
-![](.\图片\Ribbon.png)
+![](./图片/Ribbon.png)
 
 **Ribbon目前也进入维护,基本上不准备更新了**
 
-![](.\图片\Ribbon的2.png)
+![](./图片/Ribbon的2.png)
 
 **进程内LB(本地负载均衡)**
 
-![](.\图片\Ribbon的5.png)
+![](./图片/Ribbon的5.png)
 
 **集中式LB(服务端负载均衡)**
 
-![](.\图片\Ribbon的4.png)
+![](./图片/Ribbon的4.png)
 
 **区别**
 
-![](.\图片\Ribbon的3.png)
+![](./图片/Ribbon的3.png)
 
 **Ribbon就是负载均衡+RestTemplate**
 
-![](.\图片\Ribbon的6.png)
+![](./图片/Ribbon的6.png)
 
-![](.\图片\Ribbon的7.png)
+![](./图片/Ribbon的7.png)
 
-![](.\图片\Ribbon的8.png)
+![](./图片/Ribbon的8.png)
 
 ### 使用Ribbon:
 
 #### 1,默认我们使用eureka的新版本时,它默认集成了ribbon:
 
-![](.\图片\Ribbon的9.png)
+![](./图片/Ribbon的9.png)
 
 **==这个starter中集成了reibbon了==**
 
@@ -558,13 +558,13 @@ cloud-consul-order-80
 
 **放到order模块中,因为只有order访问pay时需要负载均衡**
 
-![](.\图片\Ribbon的10.png)
+![](./图片/Ribbon的10.png)
 
 #### 3,RestTemplate类:
 
-![](.\图片\Ribbon的11.png)
+![](./图片/Ribbon的11.png)
 
-![](.\图片\Ribbon的12.png)
+![](./图片/Ribbon的12.png)
 
 ```java
 RestTemplate的:
@@ -578,13 +578,13 @@ RestTemplate的:
 
 **Rule接口有7个实现类,每个实现类代表一个负载均衡算法**
 
-![](.\图片\Ribbon的14.png)
+![](./图片/Ribbon的14.png)
 
 #### 使用Ribbon:
 
 **==这里使用eureka的那一套服务==**
 
-![](.\图片\Ribbon的15.png)
+![](./图片/Ribbon的15.png)
 
 **==也就是不能放在主启动类所在的包及子包下==**
 
@@ -592,15 +592,15 @@ RestTemplate的:
 
 ##### 2,额外创建一个包
 
-![](.\图片\Ribbon的16.png)
+![](./图片/Ribbon的16.png)
 
 ##### 3,创建配置类,指定负载均衡算法
 
-![](.\图片\Ribbon的17.png)
+![](./图片/Ribbon的17.png)
 
 ##### 4,在主启动类上加一个注解
 
-![](.\图片\Ribbon的18.png)
+![](./图片/Ribbon的18.png)
 
 **表示,访问CLOUD_pAYMENT_SERVICE的服务时,使用我们自定义的负载均衡算法**
 
@@ -608,57 +608,57 @@ RestTemplate的:
 
 ##### 1,ribbon的轮询算法原理
 
-![](.\图片\Ribbon的19.png)
+![](./图片/Ribbon的19.png)
 
-![](.\图片\Ribbon的21.png)
+![](./图片/Ribbon的21.png)
 
 ##### 2,自定义负载均衡算法:
 
 **1,给**pay模块(8001,8002),的controller方法添加一个方法,返回当前节点端口
 
-![](.\图片\Ribbon的23.png)
+![](./图片/Ribbon的23.png)
 
-![](.\图片\Ribbon的22.png)
+![](./图片/Ribbon的22.png)
 
 **2,修改order模块**
 
 去掉@LoadBalanced
 
-![](.\图片\Ribbon的24.png)
+![](./图片/Ribbon的24.png)
 
 ##### 3,自定义接口
 
-![](.\图片\Ribbon的29.png)
+![](./图片/Ribbon的29.png)
 
  ==具体的算法在实现类中实现==
 
 ##### 4,接口实现类
 
-![](.\图片\Ribbon的25.png)
+![](./图片/Ribbon的25.png)
 
-![](.\图片\Ribbon的26.png)
+![](./图片/Ribbon的26.png)
 
 ##### 5,修改controller:
 
-![](.\图片\Ribbon的27.png)
+![](./图片/Ribbon的27.png)
 
-![](.\图片\Ribbon的28.png)
+![](./图片/Ribbon的28.png)
 
 ##### 6,启动服务,测试即可
 
 ## 11,OpenFeign
 
-![](.\图片\Feign的1.png)
+![](./图片/Feign的1.png)
 
 **是一个声明式的web客户端,只需要创建一个接口,添加注解即可完成微服务之间的调用**
 
-![](.\图片\Feign的2.png)
+![](./图片/Feign的2.png)
 
 ==就是A要调用B,Feign就是在A中创建一个一模一样的B对外提供服务的的接口,我们调用这个接口,就可以服务到B==
 
 ### **Feign与OpenFeign区别**
 
-![](.\图片\Feign的3.png)
+![](./图片/Feign的3.png)
 
 ### 使用OpenFeign
 
@@ -675,19 +675,19 @@ RestTemplate的:
 
 #### 3,配置文件
 
-![](.\图片\Feign的4.png)
+![](./图片/Feign的4.png)
 
 #### 4,主启动类
 
-![](.\图片\Feign的5.png)
+![](./图片/Feign的5.png)
 
 #### 5,fegin需要调用的其他的服务的接口
 
-![](.\图片\Feign的6.png)
+![](./图片/Feign的6.png)
 
 #### 6,controller
 
-![](.\图片\Feign的7.png)
+![](./图片/Feign的7.png)
 
 #### 7测试:
 
@@ -707,28 +707,28 @@ RestTemplate的:
 
 **因为OpenFeign的底层是ribbon进行负载均衡,所以它的超时时间是由ribbon控制**
 
-![](.\图片\Feign的8.png)
+![](./图片/Feign的8.png)
 
 ### OpenFeign日志:
 
-![](.\图片\Feign的9.png)
+![](./图片/Feign的9.png)
 
 **OpenFeign的日志级别有:**
-![](.\图片\Feign的10.png)
+![](./图片/Feign的10.png)
 
 #### 1,使用OpenFeign的日志:
 
 **实现在配置类中添加OpenFeign的日志类**
 
-![](.\图片\Feign的11.png)
+![](./图片/Feign的11.png)
 
 #### 2,为指定类设置日志级别:
 
-![](.\图片\Feign的13.png)
+![](./图片/Feign的13.png)
 
 **配置文件中:**
 
-![](.\图片\Feign的12.png)
+![](./图片/Feign的12.png)
 
 #### 3,启动服务即可
 
@@ -736,11 +736,11 @@ RestTemplate的:
 
 ## 12,Hystrix服务降级
 
-![](.\图片\Hystrix的2.png)
+![](./图片/Hystrix的2.png)
 
-![](.\图片\Hystrix的3.png)
+![](./图片/Hystrix的3.png)
 
-![](.\图片\Hystrix的4.png)
+![](./图片/Hystrix的4.png)
 
 ### hystrix中的重要概念:
 
@@ -768,19 +768,19 @@ RestTemplate的:
 
 ##### 3,配置文件
 
-![](.\图片\Hystrix的5.png)
+![](./图片/Hystrix的5.png)
 
 ##### 4,主启动类
 
-![](.\图片\Hystrix的8.png)
+![](./图片/Hystrix的8.png)
 
 ##### 5,service
 
-![](.\图片\Hystrix的6.png)
+![](./图片/Hystrix的6.png)
 
 ##### 6controller
 
-![](.\图片\Hystrix的7.png)
+![](./图片/Hystrix的7.png)
 
 ##### 7,先测试:
 
@@ -800,19 +800,19 @@ RestTemplate的:
 
 ##### 3,配置文件
 
-![](.\图片\Hystrix的9.png)
+![](./图片/Hystrix的9.png)
 
 ##### 4,主启动类
 
-![](.\图片\Hystrix的11.png)
+![](./图片/Hystrix的11.png)
 
 ##### 5,远程调用pay模块的接口:
 
-![](.\图片\Hystrix的12.png)
+![](./图片/Hystrix的12.png)
 
 ##### 6,controller:
 
-![](.\图片\Hystrix的13.png)
+![](./图片/Hystrix的13.png)
 
 ##### 7,测试
 
@@ -820,13 +820,13 @@ RestTemplate的:
 
  再次压测2万并发,发现order访问也变慢了
 
-![](.\图片\Hystrix的14.png)
+![](./图片/Hystrix的14.png)
 
 **解决:**
 
-![](.\图片\Hystrix的15.png)
+![](./图片/Hystrix的15.png)
 
-![](.\图片\Hystrix的16.png)
+![](./图片/Hystrix的16.png)
 
 #### 3,配置服务降级:
 
@@ -834,37 +834,37 @@ RestTemplate的:
 
 ###### 1,为service的指定方法(会延迟的方法)添加@HystrixCommand注解
 
-![](.\图片\Hystrix的17.png)
+![](./图片/Hystrix的17.png)
 
 ###### 2,主启动类上,添加激活hystrix的注解
 
-![](.\图片\Hystrix的18.png)
+![](./图片/Hystrix的18.png)
 
 ###### 3,触发异常
 
-![](.\图片\Hystrix的19.png)
+![](./图片/Hystrix的19.png)
 
-![](.\图片\Hystrix的20.png)**可以看到,也触发了降级**
+![](./图片/Hystrix的20.png)**可以看到,也触发了降级**
 
 ##### 2,修改order模块,进行服务降级
 
 一般服务降级,都是放在客户端(order模块),
 
-![](.\图片\Hystrix的21.png)
+![](./图片/Hystrix的21.png)
 
 ###### 1,修改配置文件:
 
-![](.\图片\Hystrix的22.png)
+![](./图片/Hystrix的22.png)
 
 ###### **2,主启动类添加直接,启用hystrix:**
 
-![](.\图片\Hystrix的23.png)
+![](./图片/Hystrix的23.png)
 
 
 
 ###### 3,修改controller,添加降级方法什么的
 
-![](.\图片\Hystrix的24.png)
+![](./图片/Hystrix的24.png)
 
 ###### 4,测试
 
@@ -887,21 +887,21 @@ RestTemplate的:
 
 ###### 1,创建一个全局方法
 
-![](.\图片\Hystrix的26.png)
+![](./图片/Hystrix的26.png)
 
 ###### 2,使用注解指定其为全局降级方法(默认降级方法)
 
-![](.\图片\Hystrix的27.png)
+![](./图片/Hystrix的27.png)
 
-![](.\图片\Hystrix的25.png)
+![](./图片/Hystrix的25.png)
 
 ###### 3,业务方法使用默认降级方法:
 
-![](.\图片\Hystrix的28.png)
+![](./图片/Hystrix的28.png)
 
 ###### 4,测试:
 
-![](.\图片\Hystrix的29.png)
+![](./图片/Hystrix的29.png)
 
 ##### 解决代码耦合度的问题:
 
@@ -909,15 +909,15 @@ RestTemplate的:
 
 ###### 1,Payservice接口是远程调用pay模块的,我们这里创建一个类实现service接口,在实现类中统一处理异常
 
-![](.\图片\Hystrix的30.png)
+![](./图片/Hystrix的30.png)
 
 ###### 2,修改配置文件:添加:
 
-![](.\图片\Hystrix的31.png)
+![](./图片/Hystrix的31.png)
 
 ###### 3,让PayService的实现类生效:
 
-![](.\图片\Hystrix的32.png)
+![](./图片/Hystrix的32.png)
 
 ```java
 它的运行逻辑是:
@@ -932,7 +932,7 @@ RestTemplate的:
 
 ==此时将pay服务关闭,order再次访问==
 
-![](.\图片\Hystrix的33.png)
+![](./图片/Hystrix的33.png)
 
 可以看到,并没有报500错误,而是降级访问==实现类==的同名方法
 
@@ -944,26 +944,26 @@ RestTemplate的:
 
 ### 使用服务熔断:
 
-![](.\图片\Hystrix的34.png)
+![](./图片/Hystrix的34.png)
 
 **比如并发达到1000,我们就拒绝其他用户访问,在有用户访问,就访问降级方法**
 
-![](.\图片\Hystrix的35.png)
+![](./图片/Hystrix的35.png)
 
 #### 1,修改前面的pay模块
 
 ##### **1,修改Payservice接口,添加服务熔断相关的方法:**
 
-![](.\图片\Hystrix的37.png)
+![](./图片/Hystrix的37.png)
 
 这里属性整体意思是:
 10秒之内(窗口,会移动),如果并发==超过==10个,或者10个并发中,失败了6个,就开启熔断器
 
-![image-20200414152637247](.\图片\Hystrix的43.png)
+![image-20200414152637247](./图片/Hystrix的43.png)
 
 IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比如UUID,反射,IO流等工具方法什么的都整合了
 
-![](.\图片\Hystrix的36.png)
+![](./图片/Hystrix的36.png)
 
 ```java
 断路器的打开和关闭,是按照一下5步决定的
@@ -979,7 +979,7 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 添加一个测试方法;
 
-![](.\图片\Hystrix的39.png)
+![](./图片/Hystrix的39.png)
 
 ##### 3,测试:
 
@@ -987,11 +987,11 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 ==多次访问,并且错误率超过60%:==
 
-![](.\图片\Hystrix的40.png)
+![](./图片/Hystrix的40.png)
 
 此时服务熔断,此时即使访问正确的也会报错:
 
-![](.\图片\Hystrix的41.png)
+![](./图片/Hystrix的41.png)
 
 **但是,当过了几秒后,又恢复了**
 
@@ -1003,27 +1003,27 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
  以后需要什么属性,查看这个类即可
 
-![](.\图片\Hystrix的38.png)
+![](./图片/Hystrix的38.png)
 
 ### 总结:
 
-![](.\图片\Hystrix的42.png)
+![](./图片/Hystrix的42.png)
 
 **==当断路器开启后:==**
 
-​    ![](.\图片\Hystrix的44.png)
+​    ![](./图片/Hystrix的44.png)
 
 **==其他参数:==**
 
-![](.\图片\Hystrix的45.png)
+![](./图片/Hystrix的45.png)
 
-![](.\图片\Hystrix的46.png)
+![](./图片/Hystrix的46.png)
 
-![](.\图片\Hystrix的47.png)
+![](./图片/Hystrix的47.png)
 
-![](.\图片\Hystrix的48.png)
+![](./图片/Hystrix的48.png)
 
-![](.\图片\Hystrix的49.png)
+![](./图片/Hystrix的49.png)
 
 **熔断整体流程:**
 
@@ -1050,7 +1050,7 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 #### HystrixDashboard
 
-![](.\图片\Hystrix的51.png)
+![](./图片/Hystrix的51.png)
 
 #### 2,使用HystrixDashboard:
 
@@ -1062,17 +1062,17 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 ##### 3,配置文件
 
-![](.\图片\Hystrix的52.png)
+![](./图片/Hystrix的52.png)
 
 ##### 4,主启动类
 
-![](.\图片\Hystrix的53.png)
+![](./图片/Hystrix的53.png)
 
 ##### 5,修改所有pay模块(8001,8002,8003...)
 
 **他们都添加一个pom依赖:**
 
-![](.\图片\Hystrix的54.png)
+![](./图片/Hystrix的54.png)
 
 之前的pom文件中都添加过了,==这个是springboot的监控组件==
 
@@ -1086,7 +1086,7 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 ==8001的主启动类添加:==
 
-![](.\图片\Hystrix的55.png)
+![](./图片/Hystrix的55.png)
 
 **其他8002,8003都是一样的**
 
@@ -1096,19 +1096,19 @@ IdUtil是Hutool包下的类,这个Hutool就是整合了所有的常用方法,比
 
 **然后在web界面,指定9001要监控8001:**
 
-##### ![](.\图片\Hystrix的56.png)
+##### ![](./图片/Hystrix的56.png)
 
-![](.\图片\Hystrix的57.png)
+![](./图片/Hystrix的57.png)
 
-![](.\图片\Hystrix的59.png)
+![](./图片/Hystrix的59.png)
 
-![](.\图片\Hystrix的58.png)
+![](./图片/Hystrix的58.png)
 
-![](.\图片\Hystrix的60.png)
+![](./图片/Hystrix的60.png)
 
-![](.\图片\Hystrix的61.png)
+![](./图片/Hystrix的61.png)
 
-![](.\图片\Hystrix的62.png)
+![](./图片/Hystrix的62.png)
 
 # 5,服务网关:
 
@@ -1116,59 +1116,59 @@ zuul停更了,
 
 ## 13,GateWay
 
-![](.\图片\gateway的1.png)
+![](./图片/gateway的1.png)
 
-![](.\图片\gateway的2.png)
+![](./图片/gateway的2.png)
 
 **gateway之所以性能号,因为底层使用WebFlux,而webFlux底层使用netty通信(NIO)**
 
-![](.\图片\gateway的3.png)
+![](./图片/gateway的3.png)
 
 ### GateWay的特性:
 
-![](.\图片\gateway的4.png)
+![](./图片/gateway的4.png)
 
 ### GateWay与zuul的区别:
 
-![](.\图片\gateway的5.png)
+![](./图片/gateway的5.png)
 
 ### zuul1.x的模型:
 
-![](.\图片\gateway的6.png)
+![](./图片/gateway的6.png)
 
-![](.\图片\gateway的7.png)
+![](./图片/gateway的7.png)
 
 ### 什么是webflux:
 
 **是一个非阻塞的web框架,类似springmvc这样的**
 
-![](.\图片\gateway的8.png)
+![](./图片/gateway的8.png)
 
 ### GateWay的一些概念:
 
 #### 1,路由:
 
-![](.\图片\gateway的9.png)
+![](./图片/gateway的9.png)
 
 就是根据某些规则,将请求发送到指定服务上
 
 #### 2,断言:
 
-![](.\图片\gateway的10.png)
+![](./图片/gateway的10.png)
 
 就是判断,如果符合条件就是xxxx,反之yyyy
 
 #### 3,过滤:
 
-![](.\图片\gateway的11.png)
+![](./图片/gateway的11.png)
 
 ​    **路由前后,过滤请求**
 
 ### GateWay的工作原理:
 
-![](.\图片\gateway的12.png)
+![](./图片/gateway的12.png)
 
-![](.\图片\gateway的13.png)
+![](./图片/gateway的13.png)
 
 ### 使用GateWay:
 
@@ -1180,21 +1180,21 @@ zuul停更了,
 
 #### 2,配置文件
 
-![](.\图片\gateway的14.png)
+![](./图片/gateway的14.png)
 
 #### 3,主启动类
 
-![](.\图片\gateway的15.png)
+![](./图片/gateway的15.png)
 
 #### 4,针对pay模块,设置路由:
 
-![](.\图片\gateway的16.png)
+![](./图片/gateway的16.png)
 
-![](.\图片\gateway的18.png)
+![](./图片/gateway的18.png)
 
 **==修改GateWay模块(9527)的配置文件==:**
 
-![](.\图片\gateway的17.png)
+![](./图片/gateway的17.png)
 
 这里表示,
 
@@ -1215,7 +1215,7 @@ zuul停更了,
 
  localhost:9527/payment/get/1
 
-![](.\图片\gateway的19.png)
+![](./图片/gateway的19.png)
 
 #### 6,GateWay的网关配置,
 
@@ -1225,7 +1225,7 @@ zuul停更了,
 
 ##### 创建配置类:
 
-![](.\图片\gateway的20.png)
+![](./图片/gateway的20.png)
 
 #### 8,然后重启服务即可
 
@@ -1241,30 +1241,30 @@ zuul停更了,
 
 #### 修改GateWay模块的配置文件:
 
-![](.\图片\gateway的21.png)
+![](./图片/gateway的21.png)
 
 #### 然后就可以启动微服务.测试
 
 ### Pridicate断言:
 
-![](.\图片\gateway的24.png)
+![](./图片/gateway的24.png)
 
 **我们之前在配置文件中配置了断言:**
 
-![](.\图片\gateway的22.png)
+![](./图片/gateway的22.png)
 
 **这个断言表示,如果外部访问路径是指定路径,就路由到指定微服务上**
 
 可以看到,这里有一个Path,这个是断言的一种,==断言的类型==:
 
-![](.\图片\gateway的23.png)
+![](./图片/gateway的23.png)
 
 ```java
 After:
         可以指定,只有在指定时间后,才可以路由到指定微服务
 ```
 
-![](.\图片\gateway的26.png)
+![](./图片/gateway的26.png)
 
  这里表示,只有在==2020年的2月21的15点51分37秒==之后,访问==才可以路由==
 
@@ -1272,7 +1272,7 @@ After:
 
 如何获取当前时区?**
 
-![](.\图片\gateway的25.png)
+![](./图片/gateway的25.png)
 
 ```java
 before:
@@ -1281,28 +1281,28 @@ before:
         需要指定两个时间,在他们之间的时间才可以访问
 ```
 
-![](.\图片\gateway的27.png)
+![](./图片/gateway的27.png)
 
 ```java
 cookie:
         只有包含某些指定cookie(key,value),的请求才可以路由
 ```
 
-![](.\图片\gateway的28.png)
+![](./图片/gateway的28.png)
 
-![](.\图片\gateway的29.png)
+![](./图片/gateway的29.png)
 
 ```java
 Header:
         只有包含指定请求头的请求,才可以路由
 ```
 
-![](.\图片\gateway的31.png)
+![](./图片/gateway的31.png)
 
-![](.\图片\gateway的32.png)
+![](./图片/gateway的32.png)
 
 测试:
-![](.\图片\gateway的33.png)
+![](./图片/gateway的33.png)
 
 ```java
 host:
@@ -1311,13 +1311,13 @@ host:
         那么这里就可以设置,只有用户是www.aa.com的请求,才进行路由
 ```
 
-![](.\图片\gateway的34.png)
+![](./图片/gateway的34.png)
 
-![gateway的34](.\图片\gateway的35.png)
+![gateway的34](./图片/gateway的35.png)
 
-![](.\图片\gateway的36.png)
+![](./图片/gateway的36.png)
 
-![](.\图片\gateway的37.png)
+![](./图片/gateway的37.png)
 
 可以看到,如果带了域名访问,就可以,但是直接访问ip地址.就报错了
 
@@ -1326,7 +1326,7 @@ method:
         只有指定请求才可以路由,比如get请求...
 ```
 
-![](.\图片\gateway的38.png)
+![](./图片/gateway的38.png)
 
 ```java
 path:
@@ -1334,18 +1334,18 @@ path:
         比如访问,/abc才路由
 ```
 
-![](.\图片\gateway的39.png)
+![](./图片/gateway的39.png)
 
 ```java
 Query:
         必须带有请求参数才可以访问
 ```
 
-![](.\图片\gateway的40.png)
+![](./图片/gateway的40.png)
 
 ### Filter过滤器:
 
-![](.\图片\gateway的41.png)
+![](./图片/gateway的41.png)
 
 #### 生命周期:
 
@@ -1353,13 +1353,13 @@ Query:
 
 #### 种类:
 
-![](.\图片\gateway的42.png)
+![](./图片/gateway的42.png)
 
 GateWayFilter,单一的过滤器
 
 **与断言类似,比如闲置,请求头,只有特定的请求头才放行,反之就过滤**:
 
-![](.\图片\gateway的43.png)
+![](./图片/gateway的43.png)
 
 GlobalFilter,全局过滤器:
 
@@ -1367,13 +1367,13 @@ GlobalFilter,全局过滤器:
 
 实现两个接口
 
-![](.\图片\gateway的44.png)
+![](./图片/gateway的44.png)
 
 ​    **然后启动服务,即可,因为过滤器通过@COmponet已经加入到容器了**
 
-![](.\图片\gateway的46.png)
+![](./图片/gateway的46.png)
 
-![](.\图片\gateway的45.png)
+![](./图片/gateway的45.png)
 
 # 6,服务配置:
 
@@ -1388,13 +1388,13 @@ GlobalFilter,全局过滤器:
 
 所以有了springconfig配置中心
 
-![](.\图片\springconfig的1.png)
+![](./图片/springconfig的1.png)
 
-![](.\图片\springconfig的2.png)
+![](./图片/springconfig的2.png)
 
-![](.\图片\springconfig的3.png)
+![](./图片/springconfig的3.png)
 
-![](.\图片\springconfig的4.png)
+![](./图片/springconfig的4.png)
 
 ### 使用配置中心:
 
@@ -1402,7 +1402,7 @@ GlobalFilter,全局过滤器:
 
 **初始化git环境:**
 
-![](.\图片\springconfig的5.png)
+![](./图片/springconfig的5.png)
 
 #### 1,新建config模块:
 
@@ -1412,15 +1412,15 @@ GlobalFilter,全局过滤器:
 
 #### 3,配置文件
 
-![](.\图片\springconfig的6.png)
+![](./图片/springconfig的6.png)
 
 #### 4,主启动类
 
-![](.\图片\springconfig的7.png)
+![](./图片/springconfig的7.png)
 
 #### 5,修改hosts:
 
-![](.\图片\springconfig的8.png)
+![](./图片/springconfig的8.png)
 
 #### 6,配置完成
 
@@ -1428,31 +1428,31 @@ GlobalFilter,全局过滤器:
 
 启动3344    (要先启动eureka)
 
-![](.\图片\springconfig的9.png)
+![](./图片/springconfig的9.png)
 
 它实际上就是,读取到配置文件中的GitHub的地址,然后拼接上/master/config-dev.yml
 
 #### 7,读取配置文件的规则:
 
-![](.\图片\springconfig的10.png)
+![](./图片/springconfig的10.png)
 
 ==2,==
 
-![](.\图片\springconfig的11.png)
+![](./图片/springconfig的11.png)
 
 **这里默认会读取master分支,因为我们配置文件中配置了**
 
-![](.\图片\springconfig的12.png)
+![](./图片/springconfig的12.png)
 
 ==3==
 
-![](.\图片\springconfig的13.png)
+![](./图片/springconfig的13.png)
 
 注意,这个方式读取到的配置是==json格式==的
 
 **所有规则:**
 
-![](.\图片\springconfig的14.png)
+![](./图片/springconfig的14.png)
 
 ### 2,创建配置中心客户端:
 
@@ -1470,21 +1470,21 @@ GlobalFilter,全局过滤器:
 
 这个配置文件的作用是,先到配置中心加载配置,然后加载到application.yml中
 
-![](.\图片\springconfig的15.png)
+![](./图片/springconfig的15.png)
 
-![](.\图片\springconfig的16.png)
+![](./图片/springconfig的16.png)
 
 #### 4,主启动类:
 
-![](.\图片\springconfig的17.png)
+![](./图片/springconfig的17.png)
 
 #### 5,controller类
 
 就是上面提到的,以rest风格将配置对外暴露
 
-![](.\图片\springconfig的18.png)
+![](./图片/springconfig的18.png)
 
-![](.\图片\springconfig的19.png)
+![](./图片/springconfig的19.png)
 
 **如果客户端运行正常,就会读取到github上配置文件的,config.info下的配置**
 
@@ -1494,7 +1494,7 @@ GlobalFilter,全局过滤器:
 
  访问3355的 /configInfo
 
-![](.\图片\springconfig的21.png)
+![](./图片/springconfig的21.png)
 
 #### 7,问题::
 
@@ -1508,15 +1508,15 @@ GlobalFilter,全局过滤器:
 
 ##### 1,修改3355,添加一个pom依赖:
 
-![](.\图片\springconfig的22.png)
+![](./图片/springconfig的22.png)
 
 ##### 2,修改配置文件,添加一个配置:
 
-![](.\图片\springconfig的23.png)
+![](./图片/springconfig的23.png)
 
 ##### 3,修改controller:
 
-![](.\图片\springconfig的24.png)
+![](./图片/springconfig的24.png)
 
 ##### 4,此时重启服务
 
@@ -1524,7 +1524,7 @@ GlobalFilter,全局过滤器:
 
 因为此时,还需要==外部==发送post请求通知3355
 
-![](.\图片\springconfig的25.png)
+![](./图片/springconfig的25.png)
 
 **此时在刷新3355,发现可以获取到最新的配置文件了,这就实现了动态获取配置文件,因为3355并没有重启**
 
@@ -1550,11 +1550,11 @@ GlobalFilter,全局过滤器:
 
 ## SpringCloud Bus:
 
-![](.\图片\springconfig的26.png)
+![](./图片/springconfig的26.png)
 
-![](.\图片\springconfig的27.png)
+![](./图片/springconfig的27.png)
 
-![](.\图片\springconfig的31.png)
+![](./图片/springconfig的31.png)
 
 注意,这里年张图片,就代表两种广播方式
 
@@ -1564,7 +1564,7 @@ GlobalFilter,全局过滤器:
 
 **为什么被称为总线?**
 
-![](.\图片\springconfig的28.png)
+![](./图片/springconfig的28.png)
 
 ```java
 就是通过消息队列达到广播的效果
@@ -1575,13 +1575,13 @@ GlobalFilter,全局过滤器:
 
 #### 1,配置rabbitmq环境:
 
-![](.\图片\springconfig的29.png)
+![](./图片/springconfig的29.png)
 
 #### **2,之前只有一个配置中心客户端,这里在创建一个**
 
  ==**复制3355即可,创建为3366**==
 
-![](.\图片\springconfig的30.png)
+![](./图片/springconfig的30.png)
 
 全部复制3355的即可
 
@@ -1591,13 +1591,13 @@ GlobalFilter,全局过滤器:
 
  ==就是上面两个图片的两种方式==
 
-![](.\图片\springconfig的32.png)
+![](./图片/springconfig的32.png)
 
 **这两种方式,第二种跟合适,因为:**
 
  ==第一种的缺点:==
 
-![](.\图片\springconfig的33.png)
+![](./图片/springconfig的33.png)
 
 #### **配置第二种方式:**
 
@@ -1605,31 +1605,31 @@ GlobalFilter,全局过滤器:
 
 ###### 1,修改配置文件:
 
-![](.\图片\Bus的1.png)
+![](./图片/Bus的1.png)
 
 ###### 2,添加pom
 
 **springboot的监控组件,和消息总线**
 
-![](.\图片\Bus的3.png)
+![](./图片/Bus的3.png)
 
-![](.\图片\Bus的2.png)
+![](./图片/Bus的2.png)
 
 ##### 2,修改3355(配置中心的客户端)
 
 ###### 1,pom:
 
-![](.\图片\Bus的3.png)
+![](./图片/Bus的3.png)
 
-![Bus的2](.\图片\Bus的2.png)
+![Bus的2](./图片/Bus的2.png)
 
 ###### 2,配置文件:
 
 ==注意配置文件的名字,要改为bootstrap.yml==
 
-![](.\图片\Bus的5.png)
+![](./图片/Bus的5.png)
 
-![image-20200415102708661](.\图片\Bus的4)
+![image-20200415102708661](./图片/Bus的4.png)
 
 ##### 3,修改3366(也是配置中心的客户端)
 
@@ -1643,11 +1643,11 @@ GlobalFilter,全局过滤器:
 
 ==此时只需要刷新3344,即可让3355,3366动态获取最新的配置文件==
 
-![](.\图片\Bus的6.png)
+![](./图片/Bus的6.png)
 
 其原理就是:
 
-![](.\图片\Bus的7.png)
+![](./图片/Bus的7.png)
 
 **所有客户端都监听了一个rabbitMq的topic,我们将信息放入这个topic,所有客户端都可以送到,从而实时更新**
 
@@ -1655,15 +1655,15 @@ GlobalFilter,全局过滤器:
 
  就是只通知部分服务,比如只通知3355,不通知3366
 
-![](.\图片\Bus的8.png)
+![](./图片/Bus的8.png)
 
-![Bus的8](.\图片\Bus的9.png)
+![Bus的8](./图片/Bus的9.png)
 
 **只通知3355**
 
-![](.\图片\Bus的11.png)
+![](./图片/Bus的11.png)
 
-​    ![](.\图片\Bus的12.png)
+​    ![](./图片/Bus的12.png)
 
 **可以看到,实际上就是通过==微服务的名称+端口号==进行指定**
 
@@ -1683,41 +1683,41 @@ GlobalFilter,全局过滤器:
 
  不需要管底层是kafka还是rabbitMq
 
-![](.\图片\SpringCloudStream的1.png)
+![](./图片/SpringCloudStream的1.png)
 
 ### ==什么是Spring Cloud Stream==
 
-![](.\图片\SpringCloudStream的2.png)
+![](./图片/SpringCloudStream的2.png)
 
-![](.\图片\SpringCloudStream的3.png)
+![](./图片/SpringCloudStream的3.png)
 
-![](.\图片\SpringCloudStream的4.png)
+![](./图片/SpringCloudStream的4.png)
 
-![](.\图片\SpringCloudStream的5.png)
+![](./图片/SpringCloudStream的5.png)
 
 ### ==**Spring Cloud Stream是怎么屏蔽底层差异的?**==
 
-![](.\图片\SpringCloudStream的6.png)
+![](./图片/SpringCloudStream的6.png)
 
 **绑定器:**
 
-![](.\图片\SpringCloudStream的7.png)
+![](./图片/SpringCloudStream的7.png)
 
-![](.\图片\SpringCloudStream的8.png)
+![](./图片/SpringCloudStream的8.png)
 
-![](.\图片\SpringCloudStream的9.png)
+![](./图片/SpringCloudStream的9.png)
 
 ### **Spring Cloud Streamd 通信模式:**
 
-![](.\图片\SpringCloudStream的10.png)![](.\图片\SpringCloudStream的11.png)
+![](./图片/SpringCloudStream的10.png)![](./图片/SpringCloudStream的11.png)
 
 ### Spring Cloud Stream的业务流程:
 
-![](.\图片\SpringCloudStream的12.png)
+![](./图片/SpringCloudStream的12.png)
 
-![](.\图片\SpringCloudStream的14.png)
+![](./图片/SpringCloudStream的14.png)
 
-![](.\图片\SpringCloudStream的13.png)
+![](./图片/SpringCloudStream的13.png)
 
 ```java
 类似flume中的channel,source,sink 估计是借鉴(抄袭)的
@@ -1727,13 +1727,13 @@ GlobalFilter,全局过滤器:
 
 ### 常用注解和api:
 
-![](.\图片\SpringCloudStream的15.png)
+![](./图片/SpringCloudStream的15.png)
 
 ### 使用SpringCloudStream:
 
 需要创建三个项目,一个生产者,两个消费者
 
-![](.\图片\SpringCloudStream的16.png)
+![](./图片/SpringCloudStream的16.png)
 
 ### 1,创建生产者
 
@@ -1741,21 +1741,21 @@ GlobalFilter,全局过滤器:
 
 #### 2,配置文件
 
-![image-20200415114816133](.\图片\SpringCloudStream的17)
+![image-20200415114816133](./图片/SpringCloudStream的17.png)
 
-![](.\图片\SpringCloudStream的18.png)
+![](./图片/SpringCloudStream的18.png)
 
 #### 3,主启动类
 
-![](.\图片\SpringCloudStream的19.png)
+![](./图片/SpringCloudStream的19.png)
 
 #### 4,service和实现类
 
 service定义发送消息
 
-![](.\图片\SpringCloudStream的20.png)
+![](./图片/SpringCloudStream的20.png)
 
-![](.\图片\SpringCloudStream的21.png)
+![](./图片/SpringCloudStream的21.png)
 
 **这里,就会调用send方法,将消息发送给channel,**
 
@@ -1763,7 +1763,7 @@ service定义发送消息
 
 #### 5,controller
 
-![](.\图片\SpringCloudStream的22.png)
+![](./图片/SpringCloudStream的22.png)
 
 #### 6,可以测试
 
@@ -1785,17 +1785,17 @@ service定义发送消息
 
 **==input==就表示,当前服务是一个消费者,需要消费消息,下面就是指定消费哪个Exchange中的消息**
 
-![](.\图片\SpringCloudStream的23.png)
+![](./图片/SpringCloudStream的23.png)
 
-![](.\图片\SpringCloudStream的24.png)
+![](./图片/SpringCloudStream的24.png)
 
 #### 3,主启动类
 
-![](.\图片\SpringCloudStream的25.png)
+![](./图片/SpringCloudStream的25.png)
 
 #### 4,业务类(消费数据)
 
-![](.\图片\SpringCloudStream的26.png)
+![](./图片/SpringCloudStream的26.png)
 
 **生产者发送消息时,使用send方法发送,send方法发送的是一个个Message,里面封装了数据**
 
@@ -1805,7 +1805,7 @@ service定义发送消息
 
 **此时使用生产者生产消息**
 
-![](.\图片\SpringCloudStream的27.png)
+![](./图片/SpringCloudStream的27.png)
 
 ==可以看到,消费者已经接收到消息了==
 
@@ -1831,17 +1831,17 @@ service定义发送消息
 
 但是此时查询消费者,发现8802,8803==都消费到了同一条数据==
 
-![](.\图片\SpringCloudStream的28.png)
+![](./图片/SpringCloudStream的28.png)
 
-![](.\图片\SpringCloudStream的29.png)
+![](./图片/SpringCloudStream的29.png)
 
 #### 1,自定义分组
 
 **修改8802,8803的配置文件**
 
-![](.\图片\SpringCloudStream的30.png)
+![](./图片/SpringCloudStream的30.png)
 
-![](.\图片\SpringCloudStream的31 - 副本.png)
+![](./图片/SpringCloudStream的31%20-%20副本.png)
 
 **现在将8802,8803都分到了A组**
 
@@ -1849,11 +1849,11 @@ service定义发送消息
 
 **然后此时生产者生产两条消息**
 
-![](.\图片\SpringCloudStream的33.png)
+![](./图片/SpringCloudStream的33.png)
 
-![](.\图片\SpringCloudStream的34.png)
+![](./图片/SpringCloudStream的34.png)
 
-![](.\图片\SpringCloudStream的35.png)
+![](./图片/SpringCloudStream的35.png)
 
 **可以看到,每人只消费了一条消息,并且没有重复消费**
 
@@ -1884,17 +1884,17 @@ service定义发送消息
 
 **sleuth要解决的问题:**
 
-![](.\图片\sleuth的1.png)
+![](./图片/sleuth的1.png)
 
 **而来sleuth就是用于追踪每个请求的整体链路**
 
-![](.\图片\sleuth的2.png)
+![](./图片/sleuth的2.png)
 
 ### 使用sleuth:
 
 #### 1,安装zipkin:
 
-![](.\图片\sleuth的3.png)
+![](./图片/sleuth的3.png)
 
 **运行jar包**
 
@@ -1904,15 +1904,15 @@ service定义发送消息
 
  localhost:9411/zipkin/
 
-![](.\图片\sleuth的4.png)
+![](./图片/sleuth的4.png)
 
 **一条链路完整图片:**
 
-![](.\图片\sleuth的5.png)
+![](./图片/sleuth的5.png)
 
 **精简版:**
 
-![](.\图片\sleuth的6.png)
+![](./图片/sleuth的6.png)
 
 **可以看到,类似链表的形式**
 
@@ -1924,13 +1924,13 @@ service定义发送消息
 
 **引入pom:**
 
-![](.\图片\sleuth的7.png)
+![](./图片/sleuth的7.png)
 
 这个包虽然叫zipkin但是,里面包含了zpikin与sleuth
 
 **修改配置文件:**
 
-![](.\图片\sleuth的8.png)
+![](./图片/sleuth的8.png)
 
 ##### 2,修改80
 
@@ -1946,7 +1946,7 @@ service定义发送消息
 
 启动7001.8001,80,9411
 
-![](.\图片\sleuth的9.png)
+![](./图片/sleuth的9.png)
 
 # 10,Spring CloudAlibaba:
 
@@ -1958,12 +1958,12 @@ service定义发送消息
 
 ==支持的功能==
 
-![](.\图片\Alibaba的1.png)
+![](./图片/Alibaba的1.png)
 
 几乎可以将之前的Spring Cloud代替
 
 ==具体组件==:
-![](.\图片\Alibaba的2.png)
+![](./图片/Alibaba的2.png)
 
 ## Nacos:
 
@@ -2005,9 +2005,9 @@ service定义发送消息
 
 父项目管理alibaba的依赖:
 
-![](.\图片\Alibaba的4.png)
+![](./图片/Alibaba的4.png)
 
-![](.\图片\Alibaba的3.png)
+![](./图片/Alibaba的3.png)
 
 ==9001的pom==:
 
@@ -2015,15 +2015,15 @@ service定义发送消息
 
 #### 2,配置文件
 
-![](.\图片\Alibaba的5.png)
+![](./图片/Alibaba的5.png)
 
 #### 3,启动类
 
-![](.\图片\Alibaba的6.png)
+![](./图片/Alibaba的6.png)
 
 #### 4,controller:
 
-![](.\图片\Alibaba的7.png)
+![](./图片/Alibaba的7.png)
 
 #### 5,测试
 
@@ -2051,7 +2051,7 @@ service定义发送消息
 
 #### 2,配置文件
 
-![](.\图片\Alibaba的8.png)
+![](./图片/Alibaba的8.png)
 
 **这个server-url的作用是,我们在controller,需要使用RestTempalte远程调用9001,**
 
@@ -2059,17 +2059,17 @@ service定义发送消息
 
 #### 3,主启动类
 
-![](.\图片\Alibaba的9.png)
+![](./图片/Alibaba的9.png)
 
 #### 4,编写配置类
 
  ==因为Naocs要使用Ribbon进行负载均衡,那么就需要使用RestTemplate==
 
-![](.\图片\Alibaba的10.png)
+![](./图片/Alibaba的10.png)
 
 #### 5,controller:
 
-![](.\图片\Alibaba的11.png)
+![](./图片/Alibaba的11.png)
 
 #### 6,测试
 
@@ -2079,15 +2079,15 @@ service定义发送消息
 
 Nacos它既可以支持CP,也可以支持AP,可以切换
 
-![](.\图片\Alibaba的12.png)
+![](./图片/Alibaba的12.png)
 
-![](.\图片\Alibaba的13.png)
+![](./图片/Alibaba的13.png)
 
 ==下面这个curl命令,就是切换模式==
 
 ### 使用Nacos作为配置中心:
 
-![](.\图片\Alibaba的14.png)
+![](./图片/Alibaba的14.png)
 
 **==需要创建配置中心的客户端模块==**
 
@@ -2101,21 +2101,21 @@ cloudalibaba-Nacos-config-client-3377
 
  主要是为了可以与spring clodu config无缝迁移
 
-![](.\图片\Alibaba的15.png)
+![](./图片/Alibaba的15.png)
 
 ```java
 可以看到
 ```
 
-![](.\图片\Alibaba的16.png)
+![](./图片/Alibaba的16.png)
 
 #### 3,主启动类
 
-![](.\图片\Alibaba的18.png)
+![](./图片/Alibaba的18.png)
 
 #### 4,controller
 
-![](.\图片\Alibaba的17.png)
+![](./图片/Alibaba的17.png)
 
 ```java
 可以看到,这里也添加了@RefreshScope
@@ -2123,19 +2123,19 @@ cloudalibaba-Nacos-config-client-3377
 
 ```
 
-![](.\图片\Alibaba的19.png)
+![](./图片/Alibaba的19.png)
 
 #### 5,在Nacos添加配置信息:
 
 ==**Nacos的配置规则:**==
 
-![](.\图片\Alibaba的20.png)
+![](./图片/Alibaba的20.png)
 
 **配置规则,就是我们在客户端如何指定读取配置文件,配置文件的命名的规则**
 
 默认的命名方式:
 
-![](.\图片\Alibaba的21.png)
+![](./图片/Alibaba的21.png)
 
 ```java
 prefix:
@@ -2148,15 +2148,15 @@ prefix:
         就是当前文件的格式(后缀),目前只支持yml和properties
 ```
 
-![](.\图片\Alibaba的24.png)
+![](./图片/Alibaba的24.png)
 
-![](.\图片\Alibaba的25.png)
+![](./图片/Alibaba的25.png)
 
 ==在web UI上创建配置文件:==
 
-![](.\图片\Alibaba的22.png)
+![](./图片/Alibaba的22.png)
 
-![](.\图片\Alibaba的23.png)
+![](./图片/Alibaba的23.png)
 
 注意,DataId就是配置文件名字:
 
@@ -2168,7 +2168,7 @@ prefix:
 
 访问3377
 
-![](.\图片\Alibaba的26.png)
+![](./图片/Alibaba的26.png)
 
 **拿到了配置文件中的值**
 
@@ -2182,29 +2182,29 @@ prefix:
 
 ### Nacos配置中心之分类配置:
 
-![](.\图片\Alibaba的27.png)
+![](./图片/Alibaba的27.png)
 
-![](.\图片\Alibaba的28.png)
+![](./图片/Alibaba的28.png)
 
-![](.\图片\Alibaba的29.png)
+![](./图片/Alibaba的29.png)
 
 NameSpace默认有一个:public名称空间
 
 这三个类似java的: 包名 + 类名 + 方法名
 
-![](.\图片\Alibaba的30.png)
+![](./图片/Alibaba的30.png)
 
-![](.\图片\Alibaba的31.png)
+![](./图片/Alibaba的31.png)
 
 #### 1,配置不同DataId:
 
-![](.\图片\Alibaba的32.png)
+![](./图片/Alibaba的32.png)
 
-![](.\图片\Alibaba的33.png)
+![](./图片/Alibaba的33.png)
 
  ==通过配置文件,实现多环境的读取:==
 
-![](.\图片\Alibaba的34.png)
+![](./图片/Alibaba的34.png)
 
 ```java
 此时,改为dev,就会读取dev的配置文件,改为test,就会读取test的配置文件
@@ -2214,17 +2214,17 @@ NameSpace默认有一个:public名称空间
 
 直接在新建配置文件时指定组
 
-![](.\图片\Alibaba的35.png)
+![](./图片/Alibaba的35.png)
 
-![](.\图片\Alibaba的36.png)
+![](./图片/Alibaba的36.png)
 
 ==在客户端配置,使用指定组的配置文件:==
 
-![](.\图片\Alibaba的37.png)
+![](./图片/Alibaba的37.png)
 
 **这两个配置文件都要修改**
 
-![](.\图片\Alibaba的38.png)
+![](./图片/Alibaba的38.png)
 
 
 
@@ -2232,13 +2232,13 @@ NameSpace默认有一个:public名称空间
 
 #### 配置不同的namespace:
 
-![](.\图片\Alibaba的39.png)
+![](./图片/Alibaba的39.png)
 
-![](.\图片\Alibaba的42.png)
+![](./图片/Alibaba的42.png)
 
 ==客户端配置使用不同名称空间:==
 
-![](.\图片\Alibaba的41.png)
+![](./图片/Alibaba的41.png)
 
 **要通过命名空间id指定**
 
@@ -2246,13 +2246,13 @@ OK,测试
 
 ### Nacos集群和持久化配置:
 
-![](.\图片\Alibaba的45.png)
+![](./图片/Alibaba的45.png)
 
 Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,就不能使用自己的数据库
 
  不然每个节点一个数据库,那么数据就不统一了,需要使用外部的mysql
 
-![](.\图片\Alibaba的43.png)
+![](./图片/Alibaba的43.png)
 
 #### 1,单机版,切换mysql数据库:
 
@@ -2264,7 +2264,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 **2,修改Nacos安装目录下的安排application.properties,添加:**
 
-![](.\图片\Alibaba的46.png)
+![](./图片/Alibaba的46.png)
 
 **3,此时可以重启nacos,那么就会改为使用我们自己的mysql**
 
@@ -2272,7 +2272,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 ==官方架构图:==
 
-![](.\图片\Alibaba的45.png)
+![](./图片/Alibaba的45.png)
 
 **需要一个Nginx作为VIP**
 
@@ -2290,15 +2290,15 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
  这里使用3333,4444,5555作为三个Nacos节点监听的端口
 
-![](.\图片\Alibaba的47.png)
+![](./图片/Alibaba的47.png)
 
 5,我们这里就不配置在不同节点上了,就放在一个节点上
 
  既然要在一个节点上启动不同Nacos实例,就要修改startup.sh,使其根据不同端口启动不同Nacos实例
 
-![](.\图片\Alibaba的48.png)
+![](./图片/Alibaba的48.png)
 
-![](.\图片\Alibaba的49.png)
+![](./图片/Alibaba的49.png)
 
 可以看到,这个脚本就是通过jvm启动nacos
 
@@ -2306,7 +2306,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 6,配置Nginx:
 
-​            ![](.\图片\Alibaba的50.png)
+​            ![](./图片/Alibaba的50.png)
 
 7,启动Nacos:
 ./startup.sh -p 3333
@@ -2324,21 +2324,21 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
  如果可以进入nacos的web界面,就证明安装成功了
 
 9,将微服务注册到Nacos集群:
-![](.\图片\Alibaba的51.png)
+![](./图片/Alibaba的51.png)
 
 10,进入Nacos的web界面
 
  可以看到,已经注册成功
 
-![](.\图片\Alibaba的52.png)
+![](./图片/Alibaba的52.png)
 
 ## Sentinel:
 
 实现熔断与限流,就是Hystrix
 
-![](.\图片\Alibaba的53.png)
+![](./图片/Alibaba的53.png)
 
-​    ![](.\图片\Alibaba的54.png)
+​    ![](./图片/Alibaba的54.png)
 
 ### ==使用sentinel:==
 
@@ -2364,15 +2364,15 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 2. 配置文件
 
-![](.\图片\Alibaba的55.png)
+![](./图片/Alibaba的55.png)
 
 3. 主启动类
 
-![](.\图片\Alibaba的56.png)
+![](./图片/Alibaba的56.png)
 
 4. controller\
 
-![](.\图片\sentinel的1.png)
+![](./图片/sentinel的1.png)
 
 5. 到这里就可以启动8401
 
@@ -2382,7 +2382,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
  访问localhost/8401/testA
 
-![](.\图片\sentinel的2.png)
+![](./图片/sentinel的2.png)
 
 6. 可以看到.已经开始监听了
 
@@ -2392,29 +2392,29 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 流量限制控制规则
 
-![](.\图片\sentinel的7.png)
+![](./图片/sentinel的7.png)
 
-![](.\图片\sentinel的3.png)
+![](./图片/sentinel的3.png)
 
-![](.\图片\sentinel的4.png)
+![](./图片/sentinel的4.png)
 
 ==流控模式==:
 
 1. 直接快速失败
 
-    ![](.\图片\sentinel的9.png)
+    ![](./图片/sentinel的9.png)
 
-    ![](.\图片\sentinel的5.png)
+    ![](./图片/sentinel的5.png)
 
        ==直接失败的效果:==
 
-    ![](.\图片\sentinel的6.png)
+    ![](./图片/sentinel的6.png)
 
 2. 线程数:
 
-   ​        ![](.\图片\sentinel的8.png)
+   ​        ![](./图片/sentinel的8.png)
 
-   ​    ![](.\图片\sentinel的10.png)
+   ​    ![](./图片/sentinel的10.png)
 
    ```
    比如a请求过来,处理很慢,在一直处理,此时b请求又过来了
@@ -2422,16 +2422,16 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
            那么就会报错
    ```
 
-   ![](.\图片\sentinel的11.png)
+   ![](./图片/sentinel的11.png)
 
 
 3. 关联:
 
-   ![](.\图片\sentinel的12.png)
+   ![](./图片/sentinel的12.png)
 
    ==应用场景:  比如**支付接口**达到阈值,就要限流下**订单的接口**,防止一直有订单==
 
-   ![](.\图片\sentinel的13.png)
+   ![](./图片/sentinel的13.png)
 
    **当testA达到阈值,qps大于1,就让testB之后的请求直接失败**
 
@@ -2444,45 +2444,45 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 5. 预热Warm up:
 
-    ​	 ![](.\图片\sentinel的14.png)
+    ​	 ![](./图片/sentinel的14.png)
 
-      ![](.\图片\sentinel的15.png)
+      ![](./图片/sentinel的15.png)
 
-     ![](.\图片\sentinel的16.png)
+     ![](./图片/sentinel的16.png)
 
      ==应用场景==
 
-     ![](.\图片\sentinel的17.png)
+     ![](./图片/sentinel的17.png)
 
 6. 排队等待:
 
-    ![](.\图片\sentinel的18.png)
+    ![](./图片/sentinel的18.png)
 
-    ![](.\图片\sentinel的19.png)
+    ![](./图片/sentinel的19.png)
 
 ### 降级规则:
 
 **就是熔断降级**
 
-![](.\图片\sentinel的21.png)
+![](./图片/sentinel的21.png)
 
-![](.\图片\sentinel的20.png)
+![](./图片/sentinel的20.png)
 
-![](.\图片\sentinel的22.png)
+![](./图片/sentinel的22.png)
 
-![](.\图片\sentinel的23.png)
+![](./图片/sentinel的23.png)
 
 #### 1,RT配置:
 
 新增一个请求方法用于测试
 
-![](.\图片\sentinel的24.png)
+![](./图片/sentinel的24.png)
 
 ==配置RT:==
 
  这里配置的PT,默认是秒级的平均响应时间
 
-![](.\图片\sentinel的25.png)
+![](./图片/sentinel的25.png)
 
 默认计算平均时间是: 1秒类进入5个请求,并且响应的平均值超过阈值(这里的200ms),就报错]
 
@@ -2490,45 +2490,45 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 ==测试==
 
-![](.\图片\sentinel的27.png)
+![](./图片/sentinel的27.png)
 
-![](.\图片\sentinel的26.png)
+![](./图片/sentinel的26.png)
 
 **默认熔断后.就直接抛出异常**
 
 #### 2,异常比例:
 
-![](.\图片\sentinel的28.png)
+![](./图片/sentinel的28.png)
 
 修改请求方法
 
-![](.\图片\sentinel的29.png)
+![](./图片/sentinel的29.png)
 
 配置:
 
-![](.\图片\sentinel的31.png)
+![](./图片/sentinel的31.png)
 
 ==如果没触发熔断,这正常抛出异常==:
 
-![](.\图片\sentinel的32.png)
+![](./图片/sentinel的32.png)
 
 ==触发熔断==:
 
-![](.\图片\sentinel的33.png)
+![](./图片/sentinel的33.png)
 
 #### 3, 异常数:
 
-![](.\图片\sentinel的34.png)
+![](./图片/sentinel的34.png)
 
-![](.\图片\sentinel的35.png)
+![](./图片/sentinel的35.png)
 
 一分钟之内,有5个请求发送异常,进入熔断
 
 ### 热点规则:
 
-![](.\图片\sentinel的36.png)
+![](./图片/sentinel的36.png)
 
-​    ![](.\图片\sentinel的37.png)
+​    ![](./图片/sentinel的37.png)
 
 比如:
 
@@ -2540,47 +2540,47 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 ==如何自定义降级方法,而不是默认的抛出异常?==
 
-![](.\图片\sentinel的38.png)
+![](./图片/sentinel的38.png)
 
 **使用@SentinelResource直接实现降级方法,它等同Hystrix的@HystrixCommand**
 
-![](.\图片\sentinel的39.png)
+![](./图片/sentinel的39.png)
 
 ==定义热点规则:==
 
-![](.\图片\sentinel的40.png)
+![](./图片/sentinel的40.png)
 
-![](.\图片\sentinel的42.png)
+![](./图片/sentinel的42.png)
 
 **此时我们访问/testHotkey并且带上才是p1**
 
  如果qps大于1,就会触发我们定义的降级方法
 
-![](.\图片\sentinel的41.png)
+![](./图片/sentinel的41.png)
 
 **但是我们的参数是P2,就没有问题**
 
-![](.\图片\sentinel的44.png)
+![](./图片/sentinel的44.png)
 
 只有带了p1,才可能会触发热点限流
 
-![](.\图片\sentinel的43.png)
+![](./图片/sentinel的43.png)
 
 #### 2,设置热点规则中的其他选项:
 
-![](.\图片\sentinel的45.png)
+![](./图片/sentinel的45.png)
 
 **需求:**
 
-![](.\图片\sentinel的46.png)
+![](./图片/sentinel的46.png)
 
-![](.\图片\sentinel的47.png)
+![](./图片/sentinel的47.png)
 
 ==测试==
 
-![](.\图片\sentinel的48.png)
+![](./图片/sentinel的48.png)
 
-![](.\图片\sentinel的49.png)
+![](./图片/sentinel的49.png)
 
 **注意:**
 
@@ -2594,7 +2594,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 只有触发热点规则才会降级
 
-![](.\图片\sentinel的50.png)
+![](./图片/sentinel的50.png)
 
 ### 3,系统规则:
 
@@ -2603,14 +2603,14 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 对整体限流,比如设置qps到达100,这里限流会限制整个系统不可以
 
-*![](.\图片\sentinel的51.png)*
+*![](./图片/sentinel的51.png)*
 
-![](.\图片\sentinel的52.png)
+![](./图片/sentinel的52.png)
 
 ==测试==:
-![](.\图片\sentinel的53.png)
+![](./图片/sentinel的53.png)
 
-![](.\图片\sentinel的54.png)
+![](./图片/sentinel的54.png)
 
 ### @SentinelResource注解:
 
@@ -2622,11 +2622,11 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
    添加我们自己的commone包的依赖
 
-   ![](.\图片\sentinel的55.png)
+   ![](./图片/sentinel的55.png)
 
 2. 额外创建一个controller类
 
-​     ![](.\图片\sentinel的56.png)
+​     ![](./图片/sentinel的56.png)
 
 
 3. 配置限流
@@ -2635,19 +2635,19 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     **这样也是可以的,也就是不一定要指定访问路径**
 
-    ![](.\图片\sentinel的57.png)
+    ![](./图片/sentinel的57.png)
 
 4. 测试.
 
     可以看到已经进入降级方法了
 
-    ![](.\图片\sentinel的58.png)
+    ![](./图片/sentinel的58.png)
 
 5. ==此时我们关闭8401服务==
 
     可以看到,这些定义的规则是临时的,关闭服务,规则就没有了
 
-    ![](.\图片\sentinel的59.png)
+    ![](./图片/sentinel的59.png)
 
 **可以看到,上面配置的降级方法,又出现Hystrix遇到的问题了**
 
@@ -2659,34 +2659,34 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 1. ==单独创建一个类,用于处理限流==
 
-   ![](.\图片\sentinel的的1.png)
+   ![](./图片/sentinel的的1.png)
 
 2. ==在controller中,指定使用自定义类中的方法作为降级方法==
 
-   ![](.\图片\sentinel的的2.png)
+   ![](./图片/sentinel的的2.png)
 
 3. ==Sentinel中定义流控规则==:
 
    这里资源名,是以url指定,也可以使用@SentinelResource注解value的值指定
 
-   ![](.\图片\sentinel的的5.png)
+   ![](./图片/sentinel的的5.png)
 
 
 4. ==测试==:
 
-   ![](.\图片\sentinel的的3.png)
+   ![](./图片/sentinel的的3.png)
 
 5. ==整体==:
 
-   ![](.\图片\sentinel的的4.png)
+   ![](./图片/sentinel的的4.png)
 
 6.
 
 #### @SentinelResource注解的其他属性:
 
-![](.\图片\sentinel的的7.png)
+![](./图片/sentinel的的7.png)
 
-![](.\图片\sentinel的的6.png)
+![](./图片/sentinel的的6.png)
 
 ### 服务熔断:
 
@@ -2698,7 +2698,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 2. 配置文件
 
-    ![](.\图片\sentinel的的8.png)*
+    ![](./图片/sentinel的的8.png)*
 
 3. 主启动类
 
@@ -2717,7 +2717,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 4. controller
 
-    ![](.\图片\sentinel的的9.png)
+    ![](./图片/sentinel的的9.png)
 
      **然后启动9003.9004**
 
@@ -2729,29 +2729,29 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 2. 配置文件
 
-    ![](.\图片\sentinel的的10.png)
+    ![](./图片/sentinel的的10.png)
 
 3. 主启动类
 
-    ![](.\图片\sentinel的的11.png)
+    ![](./图片/sentinel的的11.png)
 
 4. 配置类
 
-   ![](.\图片\sentinel的的12.png)
+   ![](./图片/sentinel的的12.png)
 
 5. controller
 
-    ![](.\图片\sentinel的的13.png)
+    ![](./图片/sentinel的的13.png)
 
-    6.   **==为业务方法添加fallback来指定降级方法==**:
+    6.  **==为业务方法添加fallback来指定降级方法==**:
 
-        ![](.\图片\sentinel的的14.png)
+         ![](./图片/sentinel的的14.png)
 
         ​	==重启order==
 
         测试:
 
-        ![](.\图片\sentinel的的15.png)
+         ![](./图片/sentinel的的15.png)
 
          
 
@@ -2765,11 +2765,11 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     7.   **==为业务方法添加blockHandler,看看是什么效果==**
 
-         ![](.\图片\sentinel的的16.png)
+         ![](./图片/sentinel的的16.png)
 
          **重启84,访问业务方法:**
 
-        ![](.\图片\sentinel的的17.png)
+         ![](./图片/sentinel的的17.png)
 
          可以看到.,直接报错了,并没有降级
 
@@ -2779,15 +2779,15 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     8.   **==如果fallback和blockHandler都配置呢?==**]
 
-         ![](.\图片\sentinel的的18.png)
+         ![](./图片/sentinel的的18.png)
 
          **设置qps规则,阈值1**
 
-         ![](.\图片\sentinel的的19.png)
+         ![](./图片/sentinel的的19.png)
 
          ==测试:==
 
-        ![](.\图片\sentinel的的20.png)
+         ![](./图片/sentinel的的20.png)
 
          
 
@@ -2795,13 +2795,13 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     9.  **==@SentinelResource还有一个属性,exceptionsToIgnore==**
 
-         ![](.\图片\sentinel的的21.png)
+         ![](./图片/sentinel的的21.png)
 
          **exceptionsToIgnore指定一个异常类,**
 
         ​					**表示如果当前方法抛出的是指定的异常,不降级,直接对用户抛出异常**
 
-         ![](.\图片\sentinel的的22.png)
+         ![](./图片/sentinel的的22.png)
 
 ### sentinel整合ribbon+openFeign+fallback
 
@@ -2809,31 +2809,31 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     1. pom
 
-       ![](.\图片\sentinel的的23.png)
+       ![](./图片/sentinel的的23.png)
 
     2. 配置文件
 
-       ![](.\图片\sentinel的的24.png)
+       ![](./图片/sentinel的的24.png)
 
     3. 主启动类,也要修改
 
-       ![](.\图片\sentinel的的25.png)
+       ![](./图片/sentinel的的25.png)
 
     4. 创建远程调用pay模块的接口
 
-       ![](.\图片\sentinel的的26.png)
+       ![](./图片/sentinel的的26.png)
 
     5. 创建这个接口的实现类,用于降级
 
-       ![](.\图片\sentinel的的27.png)
+       ![](./图片/sentinel的的27.png)
 
     6. 再次修改接口,指定降级类
 
-    ![](.\图片\sentinel的的28.png)
+    ![](./图片/sentinel的的28.png)
 
     7. controller添加远程调用
 
-    ![](.\图片\sentinel的的29.png)
+    ![](./图片/sentinel的的29.png)
 
     8. 测试
 
@@ -2841,19 +2841,19 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     9. 测试,如果关闭9003.看看84会不会降级
 
-    ![](.\图片\sentinel的的30.png)
+    ![](./图片/sentinel的的30.png)
 
     **可以看到,正常降级了**
 
 **熔断框架比较**
 
-![](.\图片\sentinel的的31.png)
+![](./图片/sentinel的的31.png)
 
 ### sentinel持久化规则
 
 默认规则是临时存储的,重启sentinel就会消失
 
-![](.\图片\sentinel的的32.png)
+![](./图片/sentinel的的32.png)
 
 **这里以之前的8401为案例进行修改:**
 
@@ -2874,7 +2874,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
     添加:
 
-     ![](.\图片\sentinel的的33.png)
+     ![](./图片/sentinel的的33.png)
 
      **实际上就是指定,我们的规则要保证在哪个名称空间的哪个分组下**
 
@@ -2884,27 +2884,27 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 3. **在nacos中创建一个配置文件,dataId就是上面配置文件中指定的**
 
-   ![](.\图片\sentinel的的34.png)
+   ![](./图片/sentinel的的34.png)
 
    ==json中,这些属性的含义:==
 
-    ​	![](.\图片\sentinel的的35.png)
+    ​	![](./图片/sentinel的的35.png)
 
 4. 启动8401:
 
-   ![](.\图片\sentinel的的36.png)
+   ![](./图片/sentinel的的36.png)
 
    可以看到,直接读取到了规则
 
 5. 关闭8401
 
-    ![](.\图片\sentinel的的37.png)
+    ![](./图片/sentinel的的37.png)
 
 6. 此时重启8401,如果sentinel又可以正常读取到规则,那么证明持久化成功
 
     可以看到,又重新出现了
 
-     ![](.\图片\sentinel的的38.png)
+     ![](./图片/sentinel的的38.png)
 
 ## Seata:
 
@@ -2912,11 +2912,11 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 **分布式事务中的一些概念,也是seata中的概念:**
 
-​        ![](.\图片\seala.png)
+​        ![](./图片/seala.png)
 
-![](.\图片\seala的2.png)
+![](./图片/seala的2.png)
 
-![](.\图片\seala的3.png)
+![](./图片/seala的3.png)
 
 ### seata安装:
 
@@ -2924,11 +2924,11 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 2. **修改file.conf**
 
-   ![](.\图片\seala的4.png)
+   ![](./图片/seala的4.png)
 
-   ![](.\图片\seala的5.png)
+   ![](./图片/seala的5.png)
 
-   ![](.\图片\seala的6.png)
+   ![](./图片/seala的6.png)
 
 3. **mysql建库建表**
 
@@ -2940,7 +2940,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 配置seata作为微服务,指定注册中心
 
-![](.\图片\seala的7.png)
+![](./图片/seala的7.png)
 
 5. 启动
 
@@ -2950,21 +2950,21 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 **业务说明**
 
-![](.\图片\seala的8.png)
+![](./图片/seala的8.png)
 
 下单--->库存--->账号余额
 
 1. 创建三个数据库
 
-   ![](.\图片\seala的9.png)
+   ![](./图片/seala的9.png)
 
 2. 创建对应的表
 
-![](.\图片\seala的10.png)
+![](./图片/seala的10.png)
 
 3. 创建回滚日志表,方便查看
 
-![](.\图片\seala的11.png)
+![](./图片/seala的11.png)
 
 **注意==每个库都要执行一次==这个sql,生成回滚日志表**
 
@@ -3442,7 +3442,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
         
 
-    7.   **entity类(也叫domain类)**
+    7.  **entity类(也叫domain类)**
 
          ```java
         @Data
@@ -3460,7 +3460,7 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
          
         ```
 
-        ![](.\图片\seala的12.png)
+         ![](./图片/seala的12.png)
 
          
 
@@ -3559,9 +3559,9 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 5. **全局创建完成后,首先测试不加seata**
 
-   ![](.\图片\seala的14.png)
+   ![](./图片/seala的14.png)
 
-     ![](.\图片\seala的13.png)
+     ![](./图片/seala的13.png)
 
 
 
@@ -3612,43 +3612,43 @@ Nacos默认有自带嵌入式数据库,derby,但是如果做集群模式的话,�
 
 ### setat原理:
 
-![](.\图片\seala的15.png)
+![](./图片/seala的15.png)
 
-![](.\图片\seala的16.png)
+![](./图片/seala的16.png)
 
 **seata提供了四个模式:**
 
-![](.\图片\seala的17.png)
+![](./图片/seala的17.png)
 
-![](.\图片\seala的18.png)
+![](./图片/seala的18.png)
 
 ==第一阶段:==
 
-![](.\图片\seala的20.png)
+![](./图片/seala的20.png)
 
-​    ![](.\图片\seala的19.png)
+​    ![](./图片/seala的19.png)
 
 ==二阶段之提交==:
 
-![](.\图片\seala的21.png)
+![](./图片/seala的21.png)
 
 ==二阶段之回滚:==
 
-![](.\图片\seala的22.png)
+![](./图片/seala的22.png)
 
-![](.\图片\seala的23.png)
+![](./图片/seala的23.png)
 
 ==断点==:
 
-![](.\图片\seala的24.png)
+![](./图片/seala的24.png)
 
 **可以看到,他们的xid全局事务id是一样的,证明他们在一个事务下**
 
-![](.\图片\seala的25.png)
+![](./图片/seala的25.png)
 
 **before 和 after的原理就是**
 
-![](.\图片\seala的26.png)
+![](./图片/seala的26.png)
 
 **在更新数据之前,先解析这个更新sql,然后查询要更新的数据,进行保存**
 

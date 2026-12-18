@@ -107,15 +107,7 @@ https://bitbucket.org/nginx-goodies/nginx-sticky-module-ng/get/1.2.6.zip
 
 **执行make**
 
-**如遇报错修改源码**
-
-![image-20220513181435310](image-20220513181435310.png)
-
-
-
-打开 `ngx_http_sticky_misc.c`文件
-
-在12行添加
+如果 `make` 在编译 `ngx_http_sticky_misc.c` 时提示 SHA 或 MD5 相关的类型或函数未声明，请在该文件开头的头文件区补上以下两行，然后重新运行 `make`。
 
 ```c
 #include <openssl/sha.h>
@@ -3250,9 +3242,7 @@ l   {-raw-}：中间的内容不会解析，作为纯文本输出；
 lua_code_cache off;
 ```
 
-reload后Nginx会提示影响性能，记得在生产环境中关掉。
-
-![1569585068623](1569585068623.png)
+重新加载 Nginx 后，如果日志中出现 `lua_code_cache is off`，说明 Lua 代码缓存已关闭。此设置便于开发时调试，但会影响性能。生产环境请移除 `lua_code_cache off;` 或显式设置 `lua_code_cache on;`，然后重新加载配置。
 
 ### 测试
 
